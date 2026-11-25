@@ -1,32 +1,32 @@
 {
- "updated": "2026-11-25T09:23:05+11:00",
+ "updated": "2026-11-26T09:23:08+11:00",
  "indices": [
   {
    "index": "S&P/ASX 200",
    "market": "Australia",
-   "level": 8726.4,
-   "change_pct": 1.82,
-   "as_of": "2026-11-24",
+   "level": 8692.4,
+   "change_pct": -0.39,
+   "as_of": "2026-11-25",
    "status": "Close",
-   "source": "ShareTrader and ABC News 24-11-26 (up 155.8 pts; Mon 23-11 close about 8570.6)"
+   "source": "ShareTrader and ABC News 25-11-26 (down 34.0 pts from 8726.4)"
   },
   {
    "index": "S&P 500",
    "market": "United States",
-   "level": 7201.09,
-   "change_pct": -0.5,
-   "as_of": "2026-11-24",
+   "level": 7182.78,
+   "change_pct": -0.25,
+   "as_of": "2026-11-25",
    "status": "Close",
-   "source": "MarketScreener and Investrade 24-11-26 (down about 36 pts; Mon 23-11 +4.73% to 7237.17)"
+   "source": "The Company Chronicle (AP) and Trading Economics 25-11-26 (down about 18 pts; recovered from a 3.2% intraday fall)"
   },
   {
    "index": "Nasdaq Composite",
    "market": "United States",
-   "level": 23733.54,
-   "change_pct": -1.48,
-   "as_of": "2026-11-24",
+   "level": 23585.8,
+   "change_pct": -0.62,
+   "as_of": "2026-11-25",
    "status": "Close",
-   "source": "MarketScreener and Investrade 24-11-26 (down 356.02 pts; Mon 23-11 +6.51% to 24089.56)"
+   "source": "The Company Chronicle (AP) 25-11-26 (down about 148 pts; was down 4.6% intraday)"
   },
   {
    "index": "MSCI World (USD)",
@@ -35,51 +35,46 @@
    "change_pct": 3.62,
    "as_of": "2026-11-23",
    "status": "Close",
-   "source": "MarketScreener (end-of-day 23-11-26; 24-11-26 close not yet confirmed)"
+   "source": "MarketScreener (end-of-day 23-11-26; 24-11 and 25-11-26 closes not yet confirmed)"
   },
   {
    "index": "FTSE 100",
    "market": "United Kingdom",
-   "level": 10467.07,
-   "change_pct": -0.13,
-   "as_of": "2026-11-24",
+   "level": 10426.94,
+   "change_pct": -0.38,
+   "as_of": "2026-11-25",
    "status": "Close",
-   "source": "ad-hoc-news 24-11-26 (down 13.75 pts; Mon 23-11 close 10480.82)"
+   "source": "ad-hoc-news 25-11-26 (down 40.13 pts from 10467.07)"
   },
   {
    "index": "Shanghai Composite",
    "market": "China",
-   "level": 3548.37,
-   "change_pct": 0.27,
-   "as_of": "2026-11-24",
+   "level": 3476.47,
+   "change_pct": -2.03,
+   "as_of": "2026-11-25",
    "status": "Close",
-   "source": "ad-hoc-news 24-11-26 (up 9.42 pts)"
+   "source": "Trading Economics 25-11-26 (down about 71.9 pts; lowest close since Jul 2025)"
   },
   {
    "index": "Shenzhen Component",
    "market": "China",
-   "level": 10423.6,
-   "change_pct": -0.29,
-   "as_of": "2026-11-24",
+   "level": 10086.4,
+   "change_pct": -3.24,
+   "as_of": "2026-11-25",
    "status": "Close",
-   "source": "ad-hoc-news 24-11-26 (down 30.77 pts)"
+   "source": "Trading Economics 25-11-26 (lowest in over a year)"
   },
   {
    "index": "Hang Seng",
    "market": "Hong Kong",
-   "level": 22219.65,
-   "change_pct": -0.73,
-   "as_of": "2026-11-24",
+   "level": 21966.01,
+   "change_pct": -1.14,
+   "as_of": "2026-11-25",
    "status": "Close",
-   "source": "ad-hoc-news 24-11-26 (down 164.09 pts; 18-month low)"
+   "source": "Longbridge 25-11-26 (down 253.64 pts)"
   }
  ],
  "audusd": [
-  {
-   "date": "2026-11-17",
-   "rate": 0.6736,
-   "source": "Trading Economics (after US session Mon 16-11-26)"
-  },
   {
    "date": "2026-11-18",
    "rate": 0.6742,
@@ -109,6 +104,11 @@
    "date": "2026-11-25",
    "rate": 0.6642,
    "source": "Trading Economics (after US session Tue 24-11-26)"
+  },
+  {
+   "date": "2026-11-26",
+   "rate": 0.6628,
+   "source": "Trading Economics (25-11-26 US session; -0.18%; ABC 0.6591 at 4:10pm AEDT 25-11)"
   }
  ],
  "cash_rates": [
@@ -157,11 +157,11 @@
   {
    "country": "Australia",
    "measure": "CPI (monthly)",
-   "annual_pct": 4.3,
-   "period": "Sep 2026",
-   "released": "2026-10-28",
+   "annual_pct": 4.9,
+   "period": "Oct 2026",
+   "released": "2026-11-25",
    "target": "2–3%",
-   "underlying": "Trimmed mean 3.6%",
+   "underlying": "Trimmed mean 3.8%",
    "source": "ABS"
   },
   {
@@ -199,64 +199,64 @@
   {
    "country": "Australia",
    "tenor": "10-yr",
-   "yield_pct": 4.86,
-   "change_bp": -3,
-   "as_of": "2026-11-24",
-   "source": "Trading Economics 24-11-26"
+   "yield_pct": 4.84,
+   "change_bp": -2,
+   "as_of": "2026-11-25",
+   "source": "Trading Economics and ABC News 25-11-26"
   },
   {
    "country": "United States",
    "tenor": "10-yr",
-   "yield_pct": 4.9,
-   "change_bp": -1,
-   "as_of": "2026-11-24",
-   "source": "Investrade and Yahoo Finance 24-11-26 (4.904%)"
+   "yield_pct": 4.87,
+   "change_bp": -3,
+   "as_of": "2026-11-25",
+   "source": "Trading Economics 25-11-26 (4.87%; Yahoo about 4.85% at 3pm ET)"
   },
   {
    "country": "United Kingdom",
    "tenor": "10-yr",
-   "yield_pct": 5.2,
-   "change_bp": -1,
-   "as_of": "2026-11-24",
-   "source": "Trading Economics 24-11-26"
+   "yield_pct": 5.15,
+   "change_bp": -5,
+   "as_of": "2026-11-25",
+   "source": "Trading Economics 25-11-26 (5.148%)"
   }
  ],
  "commentary": [
   {
    "order": 1,
-   "heading": "Wall Street: big rebound, then a pause",
-   "body": "US shares staged a dramatic recovery on Monday after Nvidia's board reinstated Jensen Huang as chief executive. Nvidia jumped about 31%, the S&P 500 rose 4.73% to 7,237.2 and the Nasdaq Composite surged 6.51%. Part of that rally unwound on Tuesday as investors took profits in chip makers: Nvidia fell about 6%, AMD, Micron and HPE also dropped sharply, and Anthropic shares slipped below their IPO price. The S&P 500 eased 0.50% to 7,201.1 and the Nasdaq lost 1.48% to 23,733.5, while the Dow gained about 0.9% to close above 50,000 for the first time. Health care, consumer staples and retailers led, helped by consumer confidence reaching its highest level in nearly two years. Reports of new US tariffs on a range of trading partners also weighed on sentiment.",
-   "as_of": "2026-11-25"
+   "heading": "Wall Street claws back a sharp early fall",
+   "body": "US shares had a volatile session ahead of Thanksgiving. Selling in AI-related stocks resumed at the open, with the Nasdaq Composite down 4.6% at its low, before buyers stepped in. The S&P 500 finished 0.25% lower at 7,182.8 and the Nasdaq 0.62% lower at 23,585.8, while the Dow recovered a loss of more than 1,100 points to close up 0.33%. Nvidia fell another 3.9% and Micron about 4.5%, while Meta, Visa and Mastercard gained. Proposed US tariffs on 14 trading partners and October PCE inflation of 3.8% (core 3.3%, slightly above forecasts) reinforced expectations of a Fed rate rise in December.",
+   "as_of": "2026-11-26"
   },
   {
    "order": 2,
-   "heading": "ASX snaps its losing streak",
-   "body": "The ASX 200 slipped on Monday but rose 1.82% on Tuesday to 8,726.4, its first daily gain in nearly two weeks, with 10 of 11 sectors higher. Technology led with a gain of almost 3%, with WiseTech and TechnologyOne among the advancers, while consumer discretionary and health care also rose strongly. Gold miners such as Northern Star and Evolution gained as bullion rebounded on Monday night. Energy was the only sector to fall.",
-   "as_of": "2026-11-25"
+   "heading": "ASX dips as inflation jumps to 4.9%",
+   "body": "The ASX 200 gave back part of Tuesday's rally, falling 0.39% to 8,692.4. Materials fell about 2% as copper slid to a 13-month low, with BHP and Rio Tinto both down around 2% and gold miners weaker. Technology lost 2.2%, with Megaport and Xero among the decliners. Health care was the best sector, led by CSL and Pro Medicus, which rose after a US regulatory approval. Energy also gained on higher oil prices.",
+   "as_of": "2026-11-26"
   },
   {
    "order": 3,
    "heading": "Asia and London",
-   "body": "Japan, Korea and Taiwan rallied on the Nvidia news, but China and Hong Kong lagged amid worries about tighter US chip export controls. The Hang Seng fell 0.73% to 22,219.7, a sixth straight loss and an 18-month low, with Xiaomi and Meituan weaker. The Shanghai Composite edged up 0.27% to 3,548.4 and the Shenzhen Component slipped 0.29%. In London the FTSE 100 eased 0.13% to 10,467.1 as miners fell with metal prices.",
-   "as_of": "2026-11-25"
+   "body": "Chinese shares had their worst day in months on concerns about new US import duties. The Shanghai Composite fell 2.03% to 3,476.5, its lowest close since July 2025, and the Shenzhen Component dropped 3.24%. The Hang Seng lost 1.14% to 21,966.0, led by technology and semiconductor stocks. In London the FTSE 100 eased 0.38% to 10,426.9 as technology-linked shares fell, with consumer staples and healthcare limiting the decline.",
+   "as_of": "2026-11-26"
   },
   {
    "order": 4,
    "heading": "Central banks and inflation",
-   "body": "There were no rate decisions this week. Futures pricing points to a near-certain quarter-point Fed rise on 9 December. The latest US CPI showed prices up 0.4% in October, although an annual figure could not be published because of last year's data gap. The RBA cash rate remains 4.85%, the federal funds range 3.75–4.00% and the Bank of England rate 4.00%.",
-   "as_of": "2026-11-25"
+   "body": "Australia's monthly CPI rose 0.7% in October in seasonally adjusted terms, lifting annual inflation to 4.9% from 4.3%, above expectations. The trimmed mean rose to 3.8%. Electricity jumped 25.2% as federal rebates ended, and fuel was up 32.5% over the year. Market pricing still points to the RBA holding the cash rate at 4.85% on 8 December. There were no rate decisions overnight; the federal funds range is 3.75–4.00% and the Bank of England rate 4.00%.",
+   "as_of": "2026-11-26"
   },
   {
    "order": 5,
-   "heading": "Bonds, oil and the Australian dollar",
-   "body": "The US 10-year yield was little changed at 4.90%, the UK 10-year eased to 5.20% and Australia's 10-year fell 3 basis points to 4.86%, a four-month low, after last week's weak jobs data. Oil rose on Middle East tensions, with Brent up about 2% to US$91.40 a barrel, while gold fell back on Tuesday. The Australian dollar recovered slightly to around 66.4 US cents.",
-   "as_of": "2026-11-25"
+   "heading": "Bonds, commodities and the Australian dollar",
+   "body": "Bonds attracted safe-haven buying during the share market sell-off. The US 10-year yield eased to about 4.87%, the UK 10-year fell to 5.15% and Australia's 10-year slipped to 4.84%, near a four-month low. Copper, silver and gold fell sharply on Tuesday night. The Australian dollar briefly jumped on the CPI figures before easing to around 66.3 US cents as the US dollar firmed.",
+   "as_of": "2026-11-26"
   },
   {
    "order": 6,
    "heading": "What to watch",
-   "body": "Australia's October monthly CPI is released today, and the US PCE inflation measure is due tonight. US markets close on Thursday for Thanksgiving. The RBA meets on 8 December and the Fed on 9 December.",
-   "as_of": "2026-11-25"
+   "body": "US markets are closed today for Thanksgiving and trade a shortened session on Friday. Australian private capital expenditure figures for the September quarter are due today, with the national accounts next week. US jobs data follows on 4 December, the RBA decides on 8 December, the Fed on 9 December and US CPI is due on 10 December.",
+   "as_of": "2026-11-26"
   }
  ]
 }
