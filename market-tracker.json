@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T09:23:16+11:00",
+ "updated": "2026-11-29T09:22:48+11:00",
  "indices": [
   {
    "index": "S&P/ASX 200",
@@ -224,39 +224,39 @@
  "commentary": [
   {
    "order": 1,
-   "heading": "Wall Street rallies in a short session",
-   "body": "US shares rose strongly in Friday's half-day session after the Thanksgiving break. The S&P 500 gained 1.60% to 7,297.5 and the Nasdaq Composite jumped 2.30% to 24,129.5, as the AI-related technology stocks that drove November's slide led the recovery. Gains were broad, with Amazon up 4% at the start of the holiday shopping season and Tesla up about 5%. The S&P 500 finished the week 5.6% higher, its best week since April 2025, although it remains down for November.",
-   "as_of": "2026-11-28"
+   "heading": "Wall Street ends a strong week on a high",
+   "body": "Markets were closed over the weekend, so Friday's closes remain the latest. In a shortened post-Thanksgiving session, the S&P 500 rose 1.60% to 7,297.5 and the Nasdaq Composite gained 2.30% to 24,129.5. Technology and AI-linked stocks, which led November's sell-off, drove the rebound, with Amazon and Tesla among the bigger gainers. The S&P 500 rose 5.6% over the week, its best week since April 2025, but is still lower for November with one trading day left.",
+   "as_of": "2026-11-29"
   },
   {
    "order": 2,
-   "heading": "Technology and miners lift the ASX",
-   "body": "The ASX 200 rose 0.80% to 8,833.6 on Friday, its second straight gain, taking its weekly rise to about 2.8%. Technology was the best sector, up 3.6%, led by a 15% jump in WiseTech Global, with Life360 and NEXTDC also higher. Materials added 2.3%, taking their weekly gain to 7.6%, with gold miners and Rio Tinto strong, while energy rose 2.1%. Utilities and health care were the weakest sectors.",
-   "as_of": "2026-11-28"
+   "heading": "ASX gains 2.8% for the week",
+   "body": "The ASX 200 closed Friday up 0.80% at 8,833.6, its second gain in a row and about 2.8% higher for the week. Technology was the standout sector on Friday, led by a sharp jump in WiseTech Global, while materials added to a strong week on the back of gold miners and Rio Tinto. Energy also rose, while utilities and health care lagged.",
+   "as_of": "2026-11-29"
   },
   {
    "order": 3,
-   "heading": "Beijing's pledge sparks a China rally",
-   "body": "Chinese shares had their strongest day in about two years after a State Council meeting chaired by Premier Li Qiang called for a bigger role for state-backed funds in steadying the market and for more support for capital markets. The Shanghai Composite rose 3.73% to 3,606.5 and the Shenzhen Component surged 7.24% to 10,814.0, led by semiconductor and electronics stocks. The Hang Seng gained 2.11% to 22,694.8, with the Hang Seng Tech index up 6.5%. In London the FTSE 100 rose 0.84% to 10,698.8 as miners climbed on firmer metal prices.",
-   "as_of": "2026-11-28"
+   "heading": "China rallies on government support",
+   "body": "Chinese shares posted their best day in about two years on Friday after a State Council meeting called for state-backed funds to play a larger role in stabilising the market. The Shanghai Composite rose 3.73% to 3,606.5 and the Shenzhen Component jumped 7.24% to 10,814.0, led by chip and electronics makers. Hong Kong's Hang Seng added 2.11% to 22,694.8, and London's FTSE 100 rose 0.84% to 10,698.8, helped by miners.",
+   "as_of": "2026-11-29"
   },
   {
    "order": 4,
    "heading": "Central banks and inflation",
-   "body": "There were no rate decisions or major inflation releases in the past day. The RBA cash rate stays at 4.85%, the US federal funds range at 3.75–4.00% and the Bank of England rate at 4.00%. In Australia, a recent weak jobs report has led markets to price some chance of an RBA cut next year, even though October inflation came in at 4.9%.",
-   "as_of": "2026-11-28"
+   "body": "There were no new rate decisions or inflation releases over the weekend. The RBA cash rate is 4.85% after November's hike, the US federal funds range is 3.75–4.00% and the Bank of England rate is 4.00%. Australian monthly CPI was 4.9% in October, with trimmed mean inflation at 3.8%, still well above the RBA's 2–3% target.",
+   "as_of": "2026-11-29"
   },
   {
    "order": 5,
    "heading": "Bonds, oil and the Australian dollar",
-   "body": "Bond yields rose as investors moved back into shares. The US 10-year yield climbed to 4.94%, Australia's 10-year rose to 4.85% and the UK 10-year edged up to 5.18%. Brent crude eased 1.4% to about US$90.40 a barrel. The Australian dollar firmed to about 66.5 US cents, helped by rebounding metal prices, but is still down more than 5% for November.",
-   "as_of": "2026-11-28"
+   "body": "Bond yields rose on Friday as money moved back into shares, with the US 10-year at 4.94%, Australia's 10-year at 4.85% and the UK 10-year at 5.18%. Brent crude ended the week near US$90 a barrel. The Australian dollar finished at about 66.5 US cents, supported by firmer metal prices, but remains down for November.",
+   "as_of": "2026-11-29"
   },
   {
    "order": 6,
    "heading": "What to watch",
-   "body": "RBA Governor Michele Bullock speaks on Tuesday, and Australia's September-quarter national accounts are due next week, along with China's official factory surveys. US jobs data follow on 4 December. The RBA meets on 8 December, the Federal Reserve on 9 December, and US CPI is due on 10 December.",
-   "as_of": "2026-11-28"
+   "body": "China's official factory surveys for November are due on Monday, and US manufacturing data on Tuesday. Australia's September-quarter GDP is released on Wednesday 2 December, and RBA Governor Michele Bullock is due to speak during the week. Nvidia chief Jensen Huang appears before a US Senate committee on Thursday, and US November jobs data follow on Friday 4 December. Spain also holds a general election today, with results due on Monday morning Sydney time. Looking further ahead, the RBA meets on 8 December, the Federal Reserve on 9 December, and US CPI is due on 10 December.",
+   "as_of": "2026-11-29"
   }
  ]
 }
