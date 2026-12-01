@@ -1,32 +1,32 @@
 {
- "updated": "2026-11-29T09:22:48+11:00",
+ "updated": "2026-12-02T09:23:00+11:00",
  "indices": [
   {
    "index": "S&P/ASX 200",
    "market": "Australia",
-   "level": 8833.6,
-   "change_pct": 0.8,
-   "as_of": "2026-11-27",
+   "level": 8998.2,
+   "change_pct": 0.78,
+   "as_of": "2026-12-01",
    "status": "Close",
-   "source": "ShareTrader 27-11-26 (up 69.8 pts from 8763.8; week +2.8%)"
+   "source": "ad-hoc-news and CommBank 01-12-26 (up 69.2 pts from 8929.0; fourth straight gain)"
   },
   {
    "index": "S&P 500",
    "market": "United States",
-   "level": 7297.49,
-   "change_pct": 1.6,
-   "as_of": "2026-11-27",
+   "level": 7404.2,
+   "change_pct": 0.81,
+   "as_of": "2026-12-01",
    "status": "Close",
-   "source": "AP via Pittsburgh Post-Gazette and The Company Chronicle 27-11-26 (half-day session; up 114.71 pts from 7182.78)"
+   "source": "The Company Chronicle (Yahoo Finance data) 01-12-26 (from 7344.73 on 30-11-26 per HDFC Sky)"
   },
   {
    "index": "Nasdaq Composite",
    "market": "United States",
-   "level": 24129.5,
-   "change_pct": 2.3,
-   "as_of": "2026-11-27",
+   "level": 24800.05,
+   "change_pct": 1.31,
+   "as_of": "2026-12-01",
    "status": "Close",
-   "source": "AP via Pittsburgh Post-Gazette and The Company Chronicle 27-11-26 (half-day session; up 543.70 pts from 23585.80)"
+   "source": "The Company Chronicle (Yahoo Finance data) 01-12-26 (from 24479.21 on 30-11-26 per HDFC Sky)"
   },
   {
    "index": "MSCI World (USD)",
@@ -35,56 +35,46 @@
    "change_pct": 0.36,
    "as_of": "2026-11-26",
    "status": "Close",
-   "source": "MarketScreener end-of-day 26-11-26 (from 4595.26; 27-11-26 close not yet published)"
+   "source": "MarketScreener end-of-day 26-11-26 (from 4595.26; later closes not yet confirmed)"
   },
   {
    "index": "FTSE 100",
    "market": "United Kingdom",
-   "level": 10698.81,
+   "level": 10785.39,
    "change_pct": 0.84,
-   "as_of": "2026-11-27",
+   "as_of": "2026-12-01",
    "status": "Close",
-   "source": "ad-hoc-news 27-11-26 (up 89.51 pts from 10609.30; week +3.41%)"
+   "source": "Reuters via MarketScreener 01-12-26 (two-week high)"
   },
   {
    "index": "Shanghai Composite",
    "market": "China",
-   "level": 3606.49,
-   "change_pct": 3.73,
-   "as_of": "2026-11-27",
+   "level": 3653.22,
+   "change_pct": -0.58,
+   "as_of": "2026-12-01",
    "status": "Close",
-   "source": "ad-hoc-news 27-11-26 (up 129.61 pts from 3476.88)"
+   "source": "ad-hoc-news and Longbridge 01-12-26"
   },
   {
    "index": "Shenzhen Component",
    "market": "China",
-   "level": 10814.02,
-   "change_pct": 7.24,
-   "as_of": "2026-11-27",
+   "level": 11001.5,
+   "change_pct": -1.37,
+   "as_of": "2026-12-01",
    "status": "Close",
-   "source": "ad-hoc-news 27-11-26 (up 729.98 pts from 10084.04)"
+   "source": "Trading Economics and Longbridge 01-12-26"
   },
   {
    "index": "Hang Seng",
    "market": "Hong Kong",
-   "level": 22694.77,
-   "change_pct": 2.11,
-   "as_of": "2026-11-27",
+   "level": 22801,
+   "change_pct": -0.44,
+   "as_of": "2026-12-01",
    "status": "Close",
-   "source": "Longbridge 27-11-26 (up 467.89 pts from 22226.88)"
+   "source": "Trading Economics 01-12-26 (down 101.5 pts; Longbridge approx 22800)"
   }
  ],
  "audusd": [
-  {
-   "date": "2026-11-20",
-   "rate": 0.6662,
-   "source": "ABC News (Fri 20-11-26 approx 7am AEDT; Trading Economics 0.6659)"
-  },
-  {
-   "date": "2026-11-21",
-   "rate": 0.6613,
-   "source": "investingLive (after US session Fri 20-11-26; week -2.3%)"
-  },
   {
    "date": "2026-11-24",
    "rate": 0.6627,
@@ -109,6 +99,16 @@
    "date": "2026-11-28",
    "rate": 0.6647,
    "source": "Trading Economics (27-11-26 US session; +0.18%; FinScans 0.6675 in European trade)"
+  },
+  {
+   "date": "2026-12-01",
+   "rate": 0.6637,
+   "source": "CommBank (Tue 01-12-26 ASX session; 0.6636 Mon 30-11 5pm)"
+  },
+  {
+   "date": "2026-12-02",
+   "rate": 0.6626,
+   "source": "ABC News (approx 7am AEDT Wed 02-12-26; +0.2%; Trading Economics 0.6623)"
   }
  ],
  "cash_rates": [
@@ -199,64 +199,64 @@
   {
    "country": "Australia",
    "tenor": "10-yr",
-   "yield_pct": 4.85,
-   "change_bp": 4,
-   "as_of": "2026-11-27",
-   "source": "Trading Economics 27-11-26 (from 4.81%)"
+   "yield_pct": 4.91,
+   "change_bp": 5,
+   "as_of": "2026-12-01",
+   "source": "ABC News 02-12-26 and Trading Economics 01-12-26"
   },
   {
    "country": "United States",
    "tenor": "10-yr",
-   "yield_pct": 4.94,
-   "change_bp": 7,
-   "as_of": "2026-11-27",
-   "source": "AP via Pittsburgh Post-Gazette 27-11-26 (from 4.87% Trading Economics 25-11-26; AP quotes 4.85% late Wed)"
+   "yield_pct": 5.05,
+   "change_bp": 13,
+   "as_of": "2026-12-01",
+   "source": "The Company Chronicle (CBOE TNX 5.054% from 4.923% on 30-11-26); ABC News 02-12-26"
   },
   {
    "country": "United Kingdom",
    "tenor": "10-yr",
-   "yield_pct": 5.18,
-   "change_bp": 2,
-   "as_of": "2026-11-27",
-   "source": "Trading Economics 27-11-26 (from 5.16%)"
+   "yield_pct": 5.25,
+   "change_bp": 7,
+   "as_of": "2026-12-01",
+   "source": "Trading Economics 01-12-26"
   }
  ],
  "commentary": [
   {
    "order": 1,
-   "heading": "Wall Street ends a strong week on a high",
-   "body": "Markets were closed over the weekend, so Friday's closes remain the latest. In a shortened post-Thanksgiving session, the S&P 500 rose 1.60% to 7,297.5 and the Nasdaq Composite gained 2.30% to 24,129.5. Technology and AI-linked stocks, which led November's sell-off, drove the rebound, with Amazon and Tesla among the bigger gainers. The S&P 500 rose 5.6% over the week, its best week since April 2025, but is still lower for November with one trading day left.",
-   "as_of": "2026-11-29"
+   "heading": "Wall Street rises for a third day",
+   "body": "US shares extended their recovery from November's sell-off. On Tuesday the S&P 500 rose 0.81% to 7,404.2 and the Nasdaq Composite gained 1.31% to 24,800.1, after gains on Monday as well. Chipmakers led again, with Broadcom and Nvidia higher, while Microsoft fell. Data showed US factory activity still expanding, with the ISM manufacturing index at 55.4, and job openings rising to 7.74 million in October.",
+   "as_of": "2026-12-02"
   },
   {
    "order": 2,
-   "heading": "ASX gains 2.8% for the week",
-   "body": "The ASX 200 closed Friday up 0.80% at 8,833.6, its second gain in a row and about 2.8% higher for the week. Technology was the standout sector on Friday, led by a sharp jump in WiseTech Global, while materials added to a strong week on the back of gold miners and Rio Tinto. Energy also rose, while utilities and health care lagged.",
-   "as_of": "2026-11-29"
+   "heading": "ASX extends its winning run",
+   "body": "The ASX 200 closed Tuesday up 0.78% at 8,998.2, its fourth straight gain and a more than two-week high, after rising about 1.1% on Monday. Every sector finished higher. Energy led with a 3.6% gain as oil prices climbed, lifting Woodside, Santos and Viva Energy, while property stocks such as Lendlease and Vicinity Centres rose after data showed home prices fell 1.7% in November. The big four banks also gained, but BHP and Fortescue eased.",
+   "as_of": "2026-12-02"
   },
   {
    "order": 3,
-   "heading": "China rallies on government support",
-   "body": "Chinese shares posted their best day in about two years on Friday after a State Council meeting called for state-backed funds to play a larger role in stabilising the market. The Shanghai Composite rose 3.73% to 3,606.5 and the Shenzhen Component jumped 7.24% to 10,814.0, led by chip and electronics makers. Hong Kong's Hang Seng added 2.11% to 22,694.8, and London's FTSE 100 rose 0.84% to 10,698.8, helped by miners.",
-   "as_of": "2026-11-29"
+   "heading": "China and Hong Kong slip",
+   "body": "Chinese shares gave back some of last week's policy-driven rally. On Tuesday the Shanghai Composite fell 0.58% to 3,653.2 and the Shenzhen Component dropped 1.37% to 11,001.5, with chip and robotics stocks leading the decline after a private survey showed factory activity at a three-month low. Hong Kong's Hang Seng fell 0.44% to about 22,801. In London, the FTSE 100 rose 0.84% to 10,785.4, a two-week high, helped by banks, miners and energy companies.",
+   "as_of": "2026-12-02"
   },
   {
    "order": 4,
    "heading": "Central banks and inflation",
-   "body": "There were no new rate decisions or inflation releases over the weekend. The RBA cash rate is 4.85% after November's hike, the US federal funds range is 3.75–4.00% and the Bank of England rate is 4.00%. Australian monthly CPI was 4.9% in October, with trimmed mean inflation at 3.8%, still well above the RBA's 2–3% target.",
-   "as_of": "2026-11-29"
+   "body": "There were no new rate decisions or inflation releases. RBA Governor Michele Bullock said on Tuesday evening that inflation remains uncomfortably high and did not rule out a further rate rise; the cash rate is 4.85% and October CPI was 4.9%, with trimmed mean at 3.8%. Markets are pricing a strong chance of rate rises by the Federal Reserve, from its 3.75–4.00% range, and the Bank of England, from 4.00%, this month.",
+   "as_of": "2026-12-02"
   },
   {
    "order": 5,
    "heading": "Bonds, oil and the Australian dollar",
-   "body": "Bond yields rose on Friday as money moved back into shares, with the US 10-year at 4.94%, Australia's 10-year at 4.85% and the UK 10-year at 5.18%. Brent crude ended the week near US$90 a barrel. The Australian dollar finished at about 66.5 US cents, supported by firmer metal prices, but remains down for November.",
-   "as_of": "2026-11-29"
+   "body": "Oil jumped more than 4% on Tuesday, with Brent near US$94.60 a barrel, after renewed attacks on tankers around the Strait of Hormuz. Bond yields rose: the US 10-year closed at 5.05%, its first finish above 5% since mid-November, the UK 10-year reached 5.25% and Australia's 10-year 4.91%. The Australian dollar was at about 66.3 US cents this morning, after its worst month since 2022 in November.",
+   "as_of": "2026-12-02"
   },
   {
    "order": 6,
    "heading": "What to watch",
-   "body": "China's official factory surveys for November are due on Monday, and US manufacturing data on Tuesday. Australia's September-quarter GDP is released on Wednesday 2 December, and RBA Governor Michele Bullock is due to speak during the week. Nvidia chief Jensen Huang appears before a US Senate committee on Thursday, and US November jobs data follow on Friday 4 December. Spain also holds a general election today, with results due on Monday morning Sydney time. Looking further ahead, the RBA meets on 8 December, the Federal Reserve on 9 December, and US CPI is due on 10 December.",
-   "as_of": "2026-11-29"
+   "body": "Australia's September-quarter GDP is released at 11:30am today, a day after a record current account deficit was reported. In the US, private payrolls data are due tonight and November jobs figures on Friday 4 December. Further ahead, the RBA meets on 8 December, the Federal Reserve decides on 9 December and US CPI is due on 10 December.",
+   "as_of": "2026-12-02"
   }
  ]
 }
