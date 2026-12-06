@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T09:23:00+11:00",
+ "updated": "2026-12-07T09:23:08+11:00",
  "indices": [
   {
    "index": "S&P/ASX 200",
@@ -31,11 +31,11 @@
   {
    "index": "MSCI World (USD)",
    "market": "Global developed",
-   "level": 4757.94,
-   "change_pct": 0.18,
-   "as_of": "2026-12-03",
+   "level": 4704.09,
+   "change_pct": -1.13,
+   "as_of": "2026-12-04",
    "status": "Close",
-   "source": "MarketScreener end-of-day 03-12-26 (from 4749.28 on 02-12-26; 04-12-26 close not yet confirmed)"
+   "source": "MarketScreener end-of-day 04-12-26 (from 4757.94 on 03-12-26)"
   },
   {
    "index": "FTSE 100",
@@ -76,11 +76,6 @@
  ],
  "audusd": [
   {
-   "date": "2026-11-26",
-   "rate": 0.6628,
-   "source": "Trading Economics (25-11-26 US session; -0.18%; ABC 0.6591 at 4:10pm AEDT 25-11)"
-  },
-  {
    "date": "2026-11-27",
    "rate": 0.6635,
    "source": "Trading Economics (approx 8:50am AEDT Fri 27-11-26; +0.11%; US closed 26-11 for Thanksgiving)"
@@ -109,6 +104,11 @@
    "date": "2026-12-05",
    "rate": 0.6582,
    "source": "Trading Economics (04-12-26 US session; -0.66%; Small Caps 0.6586 at week's close; US dollar index at 21-month high)"
+  },
+  {
+   "date": "2026-12-07",
+   "rate": 0.6583,
+   "source": "ABC News (approx 6:50am AEDT Mon 07-12-26; -0.6% on Friday; Small Caps 0.6586 at week's close)"
   }
  ],
  "cash_rates": [
@@ -224,39 +224,39 @@
  "commentary": [
   {
    "order": 1,
-   "heading": "AI worries and a weak jobs report end Wall Street's week",
-   "body": "US shares fell sharply on Friday as doubts about the AI spending boom returned. The S&P 500 lost 1.47% to 7,297.1, leaving it roughly flat for the week, while the Nasdaq Composite dropped 2.37% to 24,186.8. A report that OpenAI's revenue was running about 20% below its internal target hit AI-linked shares, with Nvidia down 7.8% and Oracle down 9.4%. November payrolls showed 6,000 jobs lost, well short of forecasts for about 90,000 added, although the unemployment rate eased to 4.0%.",
-   "as_of": "2026-12-06"
+   "heading": "Wall Street ends a choppy week lower",
+   "body": "US shares fell on Friday as worries about the AI spending boom returned. A Wall Street Journal report that OpenAI's revenue growth had stalled hit chip and AI-linked stocks, with Nvidia, Broadcom and AMD each down around 8%. The S&P 500 lost 1.47% to 7,297.1, leaving it roughly flat for the week, and the Nasdaq Composite fell 2.37% to 24,186.8. November payrolls showed 6,000 jobs lost against forecasts of a gain, although unemployment eased to 4.0%. The MSCI World index fell 1.13% to 4,704.1.",
+   "as_of": "2026-12-07"
   },
   {
    "order": 2,
-   "heading": "ASX extends its winning run",
-   "body": "The ASX 200 closed Friday up 0.44% at 9,161.9, a seventh straight daily gain, and rose 3.72% over the week. Healthcare led on Friday, with CSL and Ramsay Health Care each up 3.1%, while Premier Investments fell 12.7% on weaker sales. Gold miners, energy and technology stocks were the strongest groups across the week. September-quarter GDP, released on Wednesday, showed growth of 0.3% for the quarter and 1.9% over the year, slightly below expectations.",
-   "as_of": "2026-12-06"
+   "heading": "ASX set to open higher",
+   "body": "The ASX 200 finished last week at 9,161.9, up 0.44% on Friday and 3.72% for the week, its seventh straight daily gain. Healthcare and utilities led on Friday, with CSL up 3.0%, while Premier Investments fell 12.7% on weaker sales. Gold miners, energy and technology were the strongest sectors over the week. Futures point to a gain of about 0.3% at today's open, and Metcash reports half-year results this morning.",
+   "as_of": "2026-12-07"
   },
   {
    "order": 3,
-   "heading": "Asia weakens, London firms",
-   "body": "Selling in AI-related chip and component makers weighed on Chinese and Hong Kong shares on Friday. The Shanghai Composite fell 1.24% to 3,618.7, the Shenzhen Component lost 3.03% to 10,701.1 and the Hang Seng slipped 1.17% to 22,272.5, its fourth loss in a row. London's FTSE 100 rose 0.46% to 10,976.3, helped by healthcare and consumer staples. The MSCI World index last confirmed a close of 4,757.9 on Thursday.",
-   "as_of": "2026-12-06"
+   "heading": "Asia slips, London edges up",
+   "body": "Selling in AI-related technology stocks weighed on China and Hong Kong on Friday. The Shanghai Composite fell 1.24% to 3,618.7, the Shenzhen Component dropped 3.03% to 10,701.1 and the Hang Seng lost 1.17% to 22,272.5, a fourth straight fall. London's FTSE 100 rose 0.46% to 10,976.3.",
+   "as_of": "2026-12-07"
   },
   {
    "order": 4,
    "heading": "Central banks and inflation",
-   "body": "No central bank decisions or new inflation figures were released last week. The RBA cash rate stands at 4.85% after November's rise, with October CPI at 4.9% and the trimmed mean at 3.8%. The Federal Reserve's target range is 3.75–4.00%, and the Bank of England's rate is 4.00% after it lifted rates in November. China's one-year loan prime rate remains at 3.00%.",
-   "as_of": "2026-12-06"
+   "body": "There were no rate decisions or new inflation releases over the weekend. The RBA cash rate stands at 4.85% after November's rise, with October CPI at 4.9% and the trimmed mean at 3.8%. The Federal Reserve's range is 3.75–4.00%, the Bank of England's rate is 4.00% and China's one-year loan prime rate is 3.00%.",
+   "as_of": "2026-12-07"
   },
   {
    "order": 5,
    "heading": "Bonds, oil and the Australian dollar",
-   "body": "Government bond yields fell after the US jobs data. The US 10-year yield dropped 7 basis points to 5.02% and the UK 10-year also fell 7 points to 5.18%, while Australia's 10-year held at 4.89%. Brent crude eased about 1.6% on Friday to around US$91.50 a barrel. The Australian dollar finished the week near 65.8 US cents as the US dollar index rose to a 21-month high.",
-   "as_of": "2026-12-06"
+   "body": "The US 10-year yield fell 7 basis points to 5.02% after the jobs data, and the UK 10-year also fell 7 points to 5.18%; Australia's 10-year was last at 4.89%. Brent crude eased about 1.4% to around US$91.60 a barrel, while gold rose. The Australian dollar is near 65.8 US cents after the US dollar strengthened late last week.",
+   "as_of": "2026-12-07"
   },
   {
    "order": 6,
    "heading": "What to watch",
-   "body": "It is a busy week for central banks. The RBA announces its decision at 2:30pm AEDT on Tuesday 8 December, and markets are pricing almost no chance of a change. The Federal Reserve decides on Wednesday 9 December US time (6am Thursday in Sydney), with futures pricing a quarter-point rise to 4.00–4.25%; the Bank of Canada and Reserve Bank of New Zealand also meet that day. China releases November trade figures on Tuesday and inflation on Wednesday, US November CPI follows on Thursday US time, and Broadcom and Adobe report results on Wednesday.",
-   "as_of": "2026-12-06"
+   "body": "The RBA announces its final decision of the year at 2:30pm AEDT on Tuesday 8 December, and markets expect the cash rate to stay at 4.85%. The Federal Reserve decides on Wednesday US time (early Thursday in Sydney), with futures pricing a quarter-point rise to 4.00–4.25%; the Bank of Canada and Reserve Bank of New Zealand also meet. China releases November trade and inflation data this week, and US November CPI follows the Fed decision.",
+   "as_of": "2026-12-07"
   }
  ]
 }
