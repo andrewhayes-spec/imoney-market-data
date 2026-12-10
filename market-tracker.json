@@ -1,32 +1,32 @@
 {
- "updated": "2026-12-10T09:22:58+11:00",
+ "updated": "2026-12-11T09:22:54+11:00",
  "indices": [
   {
    "index": "S&P/ASX 200",
    "market": "Australia",
-   "level": 9084.4,
-   "change_pct": -0.56,
-   "as_of": "2026-12-09",
+   "level": 9096.5,
+   "change_pct": 0.13,
+   "as_of": "2026-12-10",
    "status": "Close",
-   "source": "ShareTrader 09-12-26 (down 51.4 pts from 9135.8; third straight fall; ABC 9084)"
+   "source": "ShareTrader 10-12-26 (up 12.1 pts from 9084.4; materials +1.59%; Swingfolio +0.13%)"
   },
   {
    "index": "S&P 500",
    "market": "United States",
-   "level": 7258.07,
-   "change_pct": 0.01,
-   "as_of": "2026-12-09",
+   "level": 7046.57,
+   "change_pct": -2.91,
+   "as_of": "2026-12-10",
    "status": "Close",
-   "source": "The Company Chronicle 09-12-26 close (up 0.99 pts; AP: virtually unchanged after falling as much as 1.4% post-Fed)"
+   "source": "Vistap Global / Yahoo Finance 10-12-26 close (down 211.50 pts from 7258.07; AP -2.9%)"
   },
   {
    "index": "Nasdaq Composite",
    "market": "United States",
-   "level": 24063.38,
-   "change_pct": 0.16,
-   "as_of": "2026-12-09",
+   "level": 23334.34,
+   "change_pct": -3.03,
+   "as_of": "2026-12-10",
    "status": "Close",
-   "source": "The Company Chronicle 09-12-26 close (up 37.28 pts from 24026.10; AP +0.2%)"
+   "source": "Vistap Global / Yahoo Finance 10-12-26 close (down 729.04 pts from 24063.38; AP -3%)"
   },
   {
    "index": "MSCI World (USD)",
@@ -35,51 +35,46 @@
    "change_pct": -0.86,
    "as_of": "2026-12-07",
    "status": "Close",
-   "source": "Investing.com approx 8:28am AEDT 08-12-26 (down 40.33 pts from 4704.09; later closes not yet confirmed; flat in early European trade 09-12-26 per Reuters)"
+   "source": "Investing.com approx 8:28am AEDT 08-12-26 (down 40.33 pts from 4704.09; later closes not yet confirmed)"
   },
   {
    "index": "FTSE 100",
    "market": "United Kingdom",
-   "level": 10978.17,
-   "change_pct": 0.24,
-   "as_of": "2026-12-09",
+   "level": 10877.32,
+   "change_pct": -0.92,
+   "as_of": "2026-12-10",
    "status": "Close",
-   "source": "Yahoo Finance UK 09-12-26 (up 26.43 pts from 10951.74; Melrose +22% on takeover approach)"
+   "source": "ad-hoc-news 10-12-26 (down 100.85 pts from record 10978.17; ABC -0.9%)"
   },
   {
    "index": "Shanghai Composite",
    "market": "China",
-   "level": 3635.07,
-   "change_pct": -0.12,
-   "as_of": "2026-12-09",
+   "level": 3652.71,
+   "change_pct": 0.49,
+   "as_of": "2026-12-10",
    "status": "Close",
-   "source": "ad-hoc-news 09-12-26 (down 4.52 pts from 3639.59)"
+   "source": "ad-hoc-news 10-12-26 (up 17.64 pts from 3635.07)"
   },
   {
    "index": "Shenzhen Component",
    "market": "China",
-   "level": 10667.45,
-   "change_pct": -0.94,
-   "as_of": "2026-12-09",
+   "level": 10795.1,
+   "change_pct": 1.2,
+   "as_of": "2026-12-10",
    "status": "Close",
-   "source": "ad-hoc-news 09-12-26 (down from 10768.18)"
+   "source": "ad-hoc-news 10-12-26 (up from 10667.45)"
   },
   {
    "index": "Hang Seng",
    "market": "Hong Kong",
-   "level": 22443.29,
-   "change_pct": -0.49,
-   "as_of": "2026-12-09",
+   "level": 22424.43,
+   "change_pct": -0.08,
+   "as_of": "2026-12-10",
    "status": "Close",
-   "source": "ad-hoc-news 09-12-26 (down 109.49 pts from 22552.78)"
+   "source": "The Library / Longbridge 10-12-26 (down 18.86 pts from 22443.29)"
   }
  ],
  "audusd": [
-  {
-   "date": "2026-12-02",
-   "rate": 0.6626,
-   "source": "ABC News (approx 7am AEDT Wed 02-12-26; +0.2%; Trading Economics 0.6623)"
-  },
   {
    "date": "2026-12-04",
    "rate": 0.6625,
@@ -109,6 +104,11 @@
    "date": "2026-12-10",
    "rate": 0.657,
    "source": "ABC News (approx 7am AEDT Thu 10-12-26; -0.11% after Fed hike)"
+  },
+  {
+   "date": "2026-12-11",
+   "rate": 0.6512,
+   "source": "ABC News (approx 6:30am AEDT Fri 11-12-26; -1.4%; US dollar at three-month high per Sharecafe)"
   }
  ],
  "cash_rates": [
@@ -168,10 +168,10 @@
    "country": "United States",
    "measure": "CPI-U",
    "annual_pct": 3.7,
-   "period": "Sep 2026",
-   "released": "2026-10-14",
+   "period": "Nov 2026",
+   "released": "2026-12-10",
    "target": "2% (PCE)",
-   "underlying": "Core 2.6%",
+   "underlying": "Core 2.9%",
    "source": "BLS"
   },
   {
@@ -199,18 +199,18 @@
   {
    "country": "Australia",
    "tenor": "10-yr",
-   "yield_pct": 4.74,
-   "change_bp": -3,
-   "as_of": "2026-12-09",
-   "source": "Trading Economics 09-12-26 (change vs 4.77 recorded 08-12-26; TE shows -5 bp; ABC 4.79 at 7am AEDT 10-12-26)"
+   "yield_pct": 4.73,
+   "change_bp": -1,
+   "as_of": "2026-12-10",
+   "source": "ABC News approx 6:30am AEDT 11-12-26 (change vs 4.74 recorded 09-12-26)"
   },
   {
    "country": "United States",
    "tenor": "10-yr",
    "yield_pct": 4.93,
-   "change_bp": -9,
-   "as_of": "2026-12-09",
-   "source": "AP 09-12-26 close (fell despite Fed hike; The Company Chronicle 4.92% from 5.01%)"
+   "change_bp": -1,
+   "as_of": "2026-12-10",
+   "source": "Vistap Global 10-12-26 close 4.929% (-0.8 bp; AP: hit 4.99% after CPI then eased to 4.92%)"
   },
   {
    "country": "United Kingdom",
@@ -218,45 +218,45 @@
    "yield_pct": 5.12,
    "change_bp": 0,
    "as_of": "2026-12-09",
-   "source": "Trading Economics 09-12-26 (5.12-5.13%; about 1 bp lower on the session)"
+   "source": "Trading Economics 09-12-26 (5.12-5.13%; 10-12-26 close not yet confirmed)"
   }
  ],
  "commentary": [
   {
    "order": 1,
-   "heading": "Wall Street recovers after Fed hike",
-   "body": "The US Federal Reserve raised its target range by a quarter point to 4.00–4.25% in a unanimous decision, its second increase in three months. Officials' median projection now has the rate at 4.6% by the end of 2027, implying two more rises next year. Shares dropped as much as 1.4% after the announcement but clawed back the losses by the close. The S&P 500 finished almost unchanged at 7,258.1 (+0.01%) and the Nasdaq Composite rose 0.16% to 24,063.4, while the Dow slipped marginally. Micron jumped about 11%, while Microsoft fell about 4%. After the bell, Broadcom reported quarterly revenue and an outlook above expectations, and its shares edged higher in extended trading.",
-   "as_of": "2026-12-10"
+   "heading": "Wall Street's worst day in weeks",
+   "body": "US shares slumped on Thursday as worries about the cost and funding of the artificial intelligence build-out combined with the prospect of further rate rises. The S&P 500 fell 2.91% to 7,046.6, the Nasdaq Composite lost 3.03% to 23,334.3 and the Dow dropped almost 1,590 points, or 3.1%. Around 94% of S&P 500 stocks fell. Nvidia lost about 5% after disclosures in its delayed quarterly filing, and AI infrastructure names and Caterpillar were sold after UK developer Nscale paused a large West Virginia data centre project over financing. Broadcom was a rare gainer after strong results.",
+   "as_of": "2026-12-11"
   },
   {
    "order": 2,
-   "heading": "ASX falls for a third day",
-   "body": "The ASX 200 fell 0.56% to 9,084.4 on Wednesday, its third straight decline, as losses in miners and consumer staples outweighed a rebound in technology. Consumer staples were the weakest sector, down about 1.5%, with Woolworths' online shopping services still offline after a cyber attack that is now under criminal investigation. Materials fell about 1.4% as metal prices softened. Technology rose about 3.6% after Tuesday's sell-off, and communication services gained about 1.7%. Futures point to a flat to slightly firmer start today.",
-   "as_of": "2026-12-10"
+   "heading": "ASX ends three-day slide, but a weak start is expected",
+   "body": "The ASX 200 edged up 0.13% to 9,096.5 on Thursday, ending a run of three losses. Materials led with a gain of about 1.6%, while health care was the weakest sector, down about 1.2%. NextDC jumped about 17% after Goodman and Digital Realty bought into the company, a move its board says seeks influence without paying for control. Consumer staples fell for a fourth straight session. After Wall Street's sell-off, futures point to a fall of roughly 1.3–1.5% at today's open.",
+   "as_of": "2026-12-11"
   },
   {
    "order": 3,
-   "heading": "Asia slips as China inflation cools",
-   "body": "China's consumer prices rose 0.6% over the year to November, down from 0.7% in October, with core inflation steady at 0.8%. Mainland shares gave back some of Tuesday's gains: the Shanghai Composite eased 0.12% to 3,635.1 and the Shenzhen Component fell 0.94% to 10,667.5. Hong Kong's Hang Seng lost 0.49% to 22,443.3, as China Resources Land fell almost 9% on a proposed rights issue. In London, the FTSE 100 rose 0.24% to 10,978.2, helped by a 22% jump in Melrose on a takeover approach.",
-   "as_of": "2026-12-10"
+   "heading": "China gains, Hong Kong and London slip",
+   "body": "Mainland Chinese shares rose as chipmakers rallied on proposed US curbs on China's access to advanced AI chips, which investors saw as a boost for local suppliers. The Shanghai Composite added 0.49% to 3,652.7 and the Shenzhen Component climbed 1.20% to 10,795.1. Hong Kong's Hang Seng eased 0.08% to 22,424.4, with insurer AIA weighing. London's FTSE 100 fell 0.92% to 10,877.3 from Wednesday's record, as banks, energy and miners declined.",
+   "as_of": "2026-12-11"
   },
   {
    "order": 4,
-   "heading": "Central banks and inflation",
-   "body": "Alongside the Fed's rise, the Reserve Bank's cash rate remains at 4.85% following Tuesday's hold. The only new inflation figures since the last update were China's. Australia's latest monthly CPI was 4.9% in October, with the trimmed mean at 3.8%.",
-   "as_of": "2026-12-10"
+   "heading": "US inflation stays high",
+   "body": "US consumer prices fell 0.1% in November, thanks to a drop of almost 9% in petrol prices, but annual inflation held at 3.7%, in line with forecasts. Core inflation, which excludes food and energy, rose to 2.9% from 2.6% in September. The figures followed Wednesday's Fed rise to 4.00–4.25%. The RBA cash rate remains at 4.85%.",
+   "as_of": "2026-12-11"
   },
   {
    "order": 5,
-   "heading": "Bonds, oil and the Australian dollar",
-   "body": "US 10-year Treasury yields fell to about 4.93% despite the rate rise, as much of the tightening had already been priced in. Australia's 10-year yield eased to about 4.74%, and the UK 10-year was steady near 5.12%. Brent crude fell about 1.3% to around US$89.60 a barrel, gold eased slightly and iron ore was near US$91 a tonne. The Australian dollar slipped to about 65.7 US cents.",
-   "as_of": "2026-12-10"
+   "heading": "Bonds, commodities and the Australian dollar",
+   "body": "The US 10-year Treasury yield briefly touched 4.99% after the inflation data before settling near 4.93%, little changed on the day. Australia's 10-year yield was about 4.73%. Brent crude edged up 0.5% to around US$90.20 a barrel, while gold fell about 3% and iron ore slipped to near US$89 a tonne. The Australian dollar dropped 1.4% to about 65.1 US cents as the US dollar rose to a three-month high.",
+   "as_of": "2026-12-11"
   },
   {
    "order": 6,
    "heading": "What to watch",
-   "body": "US November CPI is due early Friday Sydney time, and the federal government releases its Mid-Year Economic and Fiscal Outlook on Friday. The Bank of England meets on 17 December, and China's loan prime rates are set on 21 December. The RBA's next meeting is in February.",
-   "as_of": "2026-12-10"
+   "body": "The federal government releases its Mid-Year Economic and Fiscal Outlook today, expected to include about $13 billion in savings. The Bank of England meets on 17 December, and China's loan prime rates are set on 21 December. The RBA's next meeting is on 9 February.",
+   "as_of": "2026-12-11"
   }
  ]
 }
