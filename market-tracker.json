@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T09:23:05+11:00",
+ "updated": "2026-12-14T09:23:08+11:00",
  "indices": [
   {
    "index": "S&P/ASX 200",
@@ -76,11 +76,6 @@
  ],
  "audusd": [
   {
-   "date": "2026-12-05",
-   "rate": 0.6582,
-   "source": "Trading Economics (04-12-26 US session; -0.66%; Small Caps 0.6586 at week's close; US dollar index at 21-month high)"
-  },
-  {
    "date": "2026-12-07",
    "rate": 0.6583,
    "source": "ABC News (approx 6:50am AEDT Mon 07-12-26; -0.6% on Friday; Small Caps 0.6586 at week's close)"
@@ -109,6 +104,11 @@
    "date": "2026-12-12",
    "rate": 0.6525,
    "source": "Trading Economics (approx 6:50am AEDT Sat 12-12-26; +0.3% on Friday after dipping to 64.8 US cents in Sydney trade per ABC)"
+  },
+  {
+   "date": "2026-12-14",
+   "rate": 0.6523,
+   "source": "ABC News (approx 6:53am AEDT Mon 14-12-26; AUD up 0.3% to 65.23 US cents; no trading over the weekend)"
   }
  ],
  "cash_rates": [
@@ -224,39 +224,39 @@
  "commentary": [
   {
    "order": 1,
-   "heading": "Wall Street ends a tough week on a mixed note",
-   "body": "Markets are closed for the weekend, so Friday's closes stand. US shares finished mixed after Thursday's heavy sell-off. Chipmakers recovered some ground, led by Broadcom and Micron, lifting the Nasdaq Composite 1.09% to 23,588.0, while the S&P 500 gained 0.28% to 7,066.2. The Dow edged lower as energy stocks followed oil down. Even so, the S&P 500 lost about 3.2% for the week and the Nasdaq about 2.5%, with doubts about how the AI data-centre boom will be funded weighing on technology shares.",
-   "as_of": "2026-12-13"
+   "heading": "Wall Street steadies after a bruising week",
+   "body": "US markets were shut over the weekend, so Friday's closes still apply. Technology shares bounced after Thursday's sharp fall, with chipmakers such as Broadcom and Micron recovering ground. The Nasdaq Composite rose 1.09% to 23,588.0 and the S&P 500 added 0.28% to 7,066.2, while the Dow slipped about 0.3% as energy stocks tracked oil lower. Across the week the S&P 500 still lost about 3.2% and the Nasdaq about 2.5%, as investors questioned the cost of the AI data-centre build-out and digested a higher US interest rate.",
+   "as_of": "2026-12-14"
   },
   {
    "order": 2,
-   "heading": "ASX has its weakest week in months",
-   "body": "The ASX 200 dropped 2.44% on Friday to 8,874.8, finishing at the day's low and down about 3.1% for the week. Losses were broad, with only around 20 stocks higher. Miners led the decline: the materials sector fell about 4% as BHP, Rio Tinto and Fortescue lost 3–4% and gold producers slid with precious metals. Banks also weighed, with CBA down 2.8%. Utilities were the only sector in positive territory.",
-   "as_of": "2026-12-13"
+   "heading": "ASX set for a firmer start",
+   "body": "The ASX 200 fell 2.44% on Friday to 8,874.8, finishing at the day's low and down about 3.1% over five sessions. Miners did most of the damage, with the materials sector off around 4% as BHP, Rio Tinto, Fortescue and gold producers fell, and CBA's 2.8% drop weighed on banks. ASX 200 futures pointed to a rise of about 0.3% at Monday's open, following Wall Street's partial recovery.",
+   "as_of": "2026-12-14"
   },
   {
    "order": 3,
-   "heading": "Asia and global shares lower",
-   "body": "Regional markets also fell on Friday. Hong Kong's Hang Seng eased 0.88% to 22,227.4, the Shanghai Composite lost 0.65% to 3,629.1 and the Shenzhen Component dropped 1.03% to 10,684.4, with chip and precious-metal stocks under pressure. London's FTSE 100 fell 0.79% to 10,790.9 as energy shares tracked oil lower and UK figures showed no economic growth in October. The MSCI World index slipped 0.14% on Friday to 4,554.2, after a 2.59% fall on Thursday.",
-   "as_of": "2026-12-13"
+   "heading": "Asia and global markets",
+   "body": "Asian markets ended Friday lower. The Hang Seng eased 0.88% to 22,227.4, the Shanghai Composite fell 0.65% to 3,629.1 and the Shenzhen Component lost 1.03% to 10,684.4. In London the FTSE 100 dropped 0.79% to 10,790.9, hurt by energy stocks and data showing the UK economy did not grow in October. The MSCI World index slipped 0.14% to 4,554.2.",
+   "as_of": "2026-12-14"
   },
   {
    "order": 4,
    "heading": "Central banks and inflation",
-   "body": "It was a busy week for policy. The RBA held its cash rate at 4.85% on Tuesday, while the US Federal Reserve raised its target range by 0.25 percentage points to 4.00–4.25% on Wednesday. US annual inflation was 3.7% in November, with core inflation at 2.9%. In China, consumer prices rose 0.6% over the year. The Bank of England's rate remains 4.00% ahead of its decision this week.",
-   "as_of": "2026-12-13"
+   "body": "Last week the RBA left its cash rate at 4.85%, while the US Federal Reserve lifted its target range by a quarter of a percentage point to 4.00–4.25%. US consumer prices rose 3.7% over the year to November, with core inflation at 2.9%, and China's annual inflation was 0.6%. The Bank of England's rate stands at 4.00% ahead of this week's meeting.",
+   "as_of": "2026-12-14"
   },
   {
    "order": 5,
-   "heading": "Bonds, oil and the Australian dollar",
-   "body": "Government bond yields fell late in the week as investors moved towards safer assets. The US 10-year yield finished at 4.88%, Australia's 10-year yield at about 4.68% and the UK 10-year gilt yield at about 5.03%. Oil fell more than 5% on Friday on hopes of easing Middle East tensions. The Australian dollar briefly dipped below 65 US cents on Friday before recovering to around 65.3 US cents.",
-   "as_of": "2026-12-13"
+   "heading": "Bonds, oil, gold and the Australian dollar",
+   "body": "Ten-year government bond yields finished last week lower, at 4.88% in the US, about 4.68% in Australia and about 5.03% in the UK. Oil fell around 6% on Friday, with Brent near US$85 a barrel, on renewed hopes for peace in the Middle East. Gold rose about 1.3%. The Australian dollar was buying about 65.2 US cents early on Monday.",
+   "as_of": "2026-12-14"
   },
   {
    "order": 6,
    "heading": "What to watch",
-   "body": "The coming week features UK inflation and US retail sales on 16 December, Australian employment figures on 17 December, and interest rate decisions from the Bank of England and the European Central Bank on 17 December, with the Bank of Japan following on 18 December. China sets its loan prime rates on 21 December, and the RBA's next meeting is on 9 February.",
-   "as_of": "2026-12-13"
+   "body": "Tuesday brings Australian consumer sentiment and China's November retail sales and industrial production figures. UK inflation and US retail sales are due on Wednesday, 16 December. Thursday brings Australia's November jobs figures and interest rate decisions from the Bank of England and the European Central Bank, followed by the Bank of Japan on Friday. In the US, Oracle reports on Monday and Micron and Nike on Thursday.",
+   "as_of": "2026-12-14"
   }
  ]
 }
