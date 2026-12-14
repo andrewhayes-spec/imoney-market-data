@@ -1,32 +1,32 @@
 {
- "updated": "2026-12-14T09:23:08+11:00",
+ "updated": "2026-12-15T09:23:21+11:00",
  "indices": [
   {
    "index": "S&P/ASX 200",
    "market": "Australia",
-   "level": 8874.8,
-   "change_pct": -2.44,
-   "as_of": "2026-12-11",
+   "level": 8865.7,
+   "change_pct": -0.1,
+   "as_of": "2026-12-14",
    "status": "Close",
-   "source": "The Library / Investing.com 11-12-26 close (down 221.7 pts from 9096.5; materials -4.0%; ABC -2.4%)"
+   "source": "ABC News 14-12-26 close (down about 9 pts from 8874.8; energy and banks down, miners and tech up; Woolworths -4.7%)"
   },
   {
    "index": "S&P 500",
    "market": "United States",
-   "level": 7066.17,
-   "change_pct": 0.28,
-   "as_of": "2026-12-11",
+   "level": 6984.58,
+   "change_pct": -1.15,
+   "as_of": "2026-12-14",
    "status": "Close",
-   "source": "The Company Chronicle / MarketScreener 11-12-26 close (up 19.6 pts from 7046.57; week -3.2%)"
+   "source": "Sharecafe / Vista Partners 14-12-26 close (down 81.59 pts from 7066.17)"
   },
   {
    "index": "Nasdaq Composite",
    "market": "United States",
-   "level": 23587.96,
-   "change_pct": 1.09,
-   "as_of": "2026-12-11",
+   "level": 23308.75,
+   "change_pct": -1.18,
+   "as_of": "2026-12-14",
    "status": "Close",
-   "source": "The Company Chronicle / MarketScreener 11-12-26 close (up 253.6 pts from 23334.34; week -2.5%)"
+   "source": "Sharecafe / Vista Partners 14-12-26 close (down 279.21 pts from 23587.96)"
   },
   {
    "index": "MSCI World (USD)",
@@ -35,51 +35,46 @@
    "change_pct": -0.14,
    "as_of": "2026-12-11",
    "status": "Close",
-   "source": "MarketScreener end-of-day 11-12-26 (down from 4560.69 on 10-12-26, which fell 2.59%)"
+   "source": "MarketScreener end-of-day 11-12-26 (no newer close published at time of refresh)"
   },
   {
    "index": "FTSE 100",
    "market": "United Kingdom",
-   "level": 10790.92,
-   "change_pct": -0.79,
-   "as_of": "2026-12-11",
+   "level": 10758,
+   "change_pct": -0.31,
+   "as_of": "2026-12-14",
    "status": "Close",
-   "source": "ad-hoc-news 11-12-26 (down 86.40 pts from 10877.32)"
+   "source": "ad-hoc-news / Wisevoter 14-12-26 (about 10758 from 10790.92; weaker metal prices)"
   },
   {
    "index": "Shanghai Composite",
    "market": "China",
-   "level": 3629.1,
-   "change_pct": -0.65,
-   "as_of": "2026-12-11",
+   "level": 3632.59,
+   "change_pct": 0.1,
+   "as_of": "2026-12-14",
    "status": "Close",
-   "source": "Longbridge / ad-hoc-news 11-12-26 (down 23.61 pts from 3652.71)"
+   "source": "ad-hoc-news / Longbridge 14-12-26 (up 3.49 pts from 3629.10)"
   },
   {
    "index": "Shenzhen Component",
    "market": "China",
-   "level": 10684.36,
-   "change_pct": -1.03,
-   "as_of": "2026-12-11",
+   "level": 10748.88,
+   "change_pct": 0.6,
+   "as_of": "2026-12-14",
    "status": "Close",
-   "source": "Longbridge / The Library 11-12-26 (down from 10795.10)"
+   "source": "ad-hoc-news / Longbridge 14-12-26 (up from 10684.36)"
   },
   {
    "index": "Hang Seng",
    "market": "Hong Kong",
-   "level": 22227.41,
-   "change_pct": -0.88,
-   "as_of": "2026-12-11",
+   "level": 22332.37,
+   "change_pct": 0.47,
+   "as_of": "2026-12-14",
    "status": "Close",
-   "source": "The Library / ad-hoc-news 11-12-26 (down 197.02 pts from 22424.43)"
+   "source": "ad-hoc-news 14-12-26 (up from 22227.41)"
   }
  ],
  "audusd": [
-  {
-   "date": "2026-12-07",
-   "rate": 0.6583,
-   "source": "ABC News (approx 6:50am AEDT Mon 07-12-26; -0.6% on Friday; Small Caps 0.6586 at week's close)"
-  },
   {
    "date": "2026-12-08",
    "rate": 0.6586,
@@ -109,6 +104,11 @@
    "date": "2026-12-14",
    "rate": 0.6523,
    "source": "ABC News (approx 6:53am AEDT Mon 14-12-26; AUD up 0.3% to 65.23 US cents; no trading over the weekend)"
+  },
+  {
+   "date": "2026-12-15",
+   "rate": 0.6454,
+   "source": "Trading Economics (approx 8:50am AEDT Tue 15-12-26; -1.1% to a one-year low; ABC 64.58 US cents at 7:20pm AEDT Mon)"
   }
  ],
  "cash_rates": [
@@ -199,18 +199,18 @@
   {
    "country": "Australia",
    "tenor": "10-yr",
-   "yield_pct": 4.68,
-   "change_bp": -5,
-   "as_of": "2026-12-11",
-   "source": "Trading Economics 11-12-26 (lowest since early March; change vs 4.73 recorded 10-12-26)"
+   "yield_pct": 4.64,
+   "change_bp": -4,
+   "as_of": "2026-12-14",
+   "source": "Trading Economics 14-12-26 (fresh nine-month low; change vs 4.68 recorded 11-12-26)"
   },
   {
    "country": "United States",
    "tenor": "10-yr",
-   "yield_pct": 4.88,
-   "change_bp": -5,
-   "as_of": "2026-12-11",
-   "source": "The Company Chronicle 11-12-26 close (from 4.93%)"
+   "yield_pct": 4.86,
+   "change_bp": -2,
+   "as_of": "2026-12-14",
+   "source": "Vista Partners 14-12-26 close (4.859%; from 4.88%)"
   },
   {
    "country": "United Kingdom",
@@ -218,45 +218,45 @@
    "yield_pct": 5.03,
    "change_bp": -8,
    "as_of": "2026-12-11",
-   "source": "Trading Economics 11-12-26 (5.03%, -8 bp on the day; lowest since late August)"
+   "source": "Trading Economics 11-12-26 (5.03%, -8 bp on the day; 14-12-26 close not confirmed, reported near 5%)"
   }
  ],
  "commentary": [
   {
    "order": 1,
-   "heading": "Wall Street steadies after a bruising week",
-   "body": "US markets were shut over the weekend, so Friday's closes still apply. Technology shares bounced after Thursday's sharp fall, with chipmakers such as Broadcom and Micron recovering ground. The Nasdaq Composite rose 1.09% to 23,588.0 and the S&P 500 added 0.28% to 7,066.2, while the Dow slipped about 0.3% as energy stocks tracked oil lower. Across the week the S&P 500 still lost about 3.2% and the Nasdaq about 2.5%, as investors questioned the cost of the AI data-centre build-out and digested a higher US interest rate.",
-   "as_of": "2026-12-14"
+   "heading": "Wall Street gives up early gains",
+   "body": "US shares opened higher on Monday but reversed course as technology and bank stocks were sold. The S&P 500 fell 1.15% to 6,984.6, the Nasdaq Composite lost 1.18% to 23,308.8 and the Dow dropped about 1.0%. Investors remained uneasy about how the AI data-centre build-out will be financed, bank shares such as JPMorgan fell on concerns about cyber attacks on the financial system, and Federal Reserve officials signalled that further rate rises remain possible. Oracle's quarterly results were also in focus.",
+   "as_of": "2026-12-15"
   },
   {
    "order": 2,
-   "heading": "ASX set for a firmer start",
-   "body": "The ASX 200 fell 2.44% on Friday to 8,874.8, finishing at the day's low and down about 3.1% over five sessions. Miners did most of the damage, with the materials sector off around 4% as BHP, Rio Tinto, Fortescue and gold producers fell, and CBA's 2.8% drop weighed on banks. ASX 200 futures pointed to a rise of about 0.3% at Monday's open, following Wall Street's partial recovery.",
-   "as_of": "2026-12-14"
+   "heading": "ASX ends flat as Woolworths slides",
+   "body": "The ASX 200 edged down 0.10% to 8,865.7 on Monday after an early rise faded. Miners recovered some of Friday's heavy losses, and technology and health care shares also gained. Energy stocks fell, with Woodside down sharply after last week's slump in oil, and the big banks were weaker. Woolworths dropped 4.7% after saying a cyber attack had cost about $180 million in sales so far, while Coles rose 2.8%. ASX 200 futures pointed to a slightly lower start on Tuesday.",
+   "as_of": "2026-12-15"
   },
   {
    "order": 3,
    "heading": "Asia and global markets",
-   "body": "Asian markets ended Friday lower. The Hang Seng eased 0.88% to 22,227.4, the Shanghai Composite fell 0.65% to 3,629.1 and the Shenzhen Component lost 1.03% to 10,684.4. In London the FTSE 100 dropped 0.79% to 10,790.9, hurt by energy stocks and data showing the UK economy did not grow in October. The MSCI World index slipped 0.14% to 4,554.2.",
-   "as_of": "2026-12-14"
+   "body": "Asian markets were mostly firmer. The Hang Seng rose 0.47% to 22,332.4, the Shanghai Composite added 0.10% to 3,632.6 and the Shenzhen Component gained 0.60% to 10,748.9, with car makers and power companies among the stronger sectors. Japan's Nikkei rose almost 1.9%. In London the FTSE 100 slipped 0.31% to about 10,758 as weaker metal prices weighed on miners.",
+   "as_of": "2026-12-15"
   },
   {
    "order": 4,
    "heading": "Central banks and inflation",
-   "body": "Last week the RBA left its cash rate at 4.85%, while the US Federal Reserve lifted its target range by a quarter of a percentage point to 4.00–4.25%. US consumer prices rose 3.7% over the year to November, with core inflation at 2.9%, and China's annual inflation was 0.6%. The Bank of England's rate stands at 4.00% ahead of this week's meeting.",
-   "as_of": "2026-12-14"
+   "body": "There were no new interest rate decisions or inflation releases on Monday. The RBA cash rate stays at 4.85% and the US Federal Reserve's target range at 4.00–4.25% after last week's rise. US consumer prices rose 3.7% over the year to November. Some Australian economists now expect the RBA to begin cutting rates during 2027.",
+   "as_of": "2026-12-15"
   },
   {
    "order": 5,
    "heading": "Bonds, oil, gold and the Australian dollar",
-   "body": "Ten-year government bond yields finished last week lower, at 4.88% in the US, about 4.68% in Australia and about 5.03% in the UK. Oil fell around 6% on Friday, with Brent near US$85 a barrel, on renewed hopes for peace in the Middle East. Gold rose about 1.3%. The Australian dollar was buying about 65.2 US cents early on Monday.",
-   "as_of": "2026-12-14"
+   "body": "The Australian dollar fell about 1.1% to around 64.5 US cents, its lowest level in about a year, as markets weighed the prospect of RBA rate cuts next year against a US central bank still raising rates. Australia's 10-year bond yield eased to about 4.64%, and the US 10-year yield slipped to 4.86%. Oil steadied after Friday's slide, with Brent near US$85 a barrel, while gold fell about 1.6%.",
+   "as_of": "2026-12-15"
   },
   {
    "order": 6,
    "heading": "What to watch",
-   "body": "Tuesday brings Australian consumer sentiment and China's November retail sales and industrial production figures. UK inflation and US retail sales are due on Wednesday, 16 December. Thursday brings Australia's November jobs figures and interest rate decisions from the Bank of England and the European Central Bank, followed by the Bank of Japan on Friday. In the US, Oracle reports on Monday and Micron and Nike on Thursday.",
-   "as_of": "2026-12-14"
+   "body": "Today brings Westpac's consumer sentiment survey and China's November retail sales and industrial production figures. US producer prices follow early on Wednesday, along with UK inflation and US retail sales. Australia's November jobs figures are due on Thursday, when the Bank of England and the European Central Bank also announce rate decisions; the Bank of Japan follows on Friday. Micron and Nike report on Thursday.",
+   "as_of": "2026-12-15"
   }
  ]
 }
