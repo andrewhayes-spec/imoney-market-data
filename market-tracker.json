@@ -1,32 +1,32 @@
 {
- "updated": "2026-12-23T09:23:12+11:00",
+ "updated": "2026-12-24T09:23:13+11:00",
  "indices": [
   {
    "index": "S&P/ASX 200",
    "market": "Australia",
-   "level": 8890.6,
-   "change_pct": 0.17,
-   "as_of": "2026-12-22",
+   "level": 8968.5,
+   "change_pct": 0.88,
+   "as_of": "2026-12-23",
    "status": "Close",
-   "source": "ad-hoc-news / StockWirex 22-12-26 close (up 15.3 pts from 8875.3)"
+   "source": "MT Newswires via Yahoo Finance 23-12-26 close (up 77.9 pts from 8890.6)"
   },
   {
    "index": "S&P 500",
    "market": "United States",
-   "level": 7318.07,
-   "change_pct": -0.42,
-   "as_of": "2026-12-22",
+   "level": 7378.44,
+   "change_pct": 0.82,
+   "as_of": "2026-12-23",
    "status": "Close",
-   "source": "AP 22-12-26 close (down 31.09 pts from 7349.16)"
+   "source": "AP 23-12-26 close (up 60.37 pts from 7318.07)"
   },
   {
    "index": "Nasdaq Composite",
    "market": "United States",
-   "level": 24745.98,
-   "change_pct": -1.08,
-   "as_of": "2026-12-22",
+   "level": 25028.96,
+   "change_pct": 1.14,
+   "as_of": "2026-12-23",
    "status": "Close",
-   "source": "AP 22-12-26 close (down 271.30 pts from 25017.28)"
+   "source": "AP 23-12-26 close (up 282.98 pts from 24745.98)"
   },
   {
    "index": "MSCI World (USD)",
@@ -35,51 +35,46 @@
    "change_pct": 0.76,
    "as_of": "2026-12-21",
    "status": "Close",
-   "source": "MarketScreener end-of-day 21-12-26 (22-12-26 close not yet published at time of refresh)"
+   "source": "MarketScreener end-of-day 21-12-26 (later closes not found at time of refresh on 24-12-26)"
   },
   {
    "index": "FTSE 100",
    "market": "United Kingdom",
-   "level": 10802.32,
-   "change_pct": 0.45,
-   "as_of": "2026-12-22",
+   "level": 10907.42,
+   "change_pct": 0.97,
+   "as_of": "2026-12-23",
    "status": "Close",
-   "source": "ad-hoc-news 22-12-26 close (up 48.87 pts from 10753.45)"
+   "source": "ad-hoc-news / Trading Economics 23-12-26 close (up 105.10 pts from 10802.32)"
   },
   {
    "index": "Shanghai Composite",
    "market": "China",
-   "level": 3603.06,
-   "change_pct": -0.58,
-   "as_of": "2026-12-22",
+   "level": 3578.63,
+   "change_pct": -0.68,
+   "as_of": "2026-12-23",
    "status": "Close",
-   "source": "Longbridge / Trading Economics 22-12-26 close"
+   "source": "Sohu 23-12-26 close (down 24.43 pts from 3603.06)"
   },
   {
    "index": "Shenzhen Component",
    "market": "China",
-   "level": 10621.37,
-   "change_pct": -1.95,
-   "as_of": "2026-12-22",
+   "level": 10437.29,
+   "change_pct": -1.73,
+   "as_of": "2026-12-23",
    "status": "Close",
-   "source": "Longbridge / Trading Economics 22-12-26 close"
+   "source": "Sohu 23-12-26 close (down 184.09 pts from 10621.37)"
   },
   {
    "index": "Hang Seng",
    "market": "Hong Kong",
-   "level": 22230.68,
-   "change_pct": 0.07,
-   "as_of": "2026-12-22",
+   "level": 22593.49,
+   "change_pct": 1.63,
+   "as_of": "2026-12-23",
    "status": "Close",
-   "source": "ad-hoc-news / The Standard 22-12-26 close (up 15 pts)"
+   "source": "Orient Ink / The Standard 23-12-26 close (up 362.81 pts from 22230.68)"
   }
  ],
  "audusd": [
-  {
-   "date": "2026-12-15",
-   "rate": 0.6454,
-   "source": "Trading Economics (approx 8:50am AEDT Tue 15-12-26; -1.1% to a one-year low; ABC 64.58 US cents at 7:20pm AEDT Mon)"
-  },
   {
    "date": "2026-12-16",
    "rate": 0.6436,
@@ -109,6 +104,11 @@
    "date": "2026-12-23",
    "rate": 0.6501,
    "source": "ABC News (approx 7:30am AEDT Wed 23-12-26; +0.2%; Finance News Network also 65.01 US cents)"
+  },
+  {
+   "date": "2026-12-24",
+   "rate": 0.6501,
+   "source": "ABC News (approx 7:20am AEDT Thu 24-12-26; +0.02%; Trading Economics 0.6505)"
   }
  ],
  "cash_rates": [
@@ -199,64 +199,64 @@
   {
    "country": "Australia",
    "tenor": "10-yr",
-   "yield_pct": 4.8,
-   "change_bp": -1,
-   "as_of": "2026-12-22",
-   "source": "Trading Economics / ABC News 22-12-26 (from 4.81 in the previous update of 17-12-26)"
+   "yield_pct": 4.83,
+   "change_bp": 3,
+   "as_of": "2026-12-23",
+   "source": "Trading Economics / ABC News 23-12-26 (from 4.80 in the previous update of 22-12-26)"
   },
   {
    "country": "United States",
    "tenor": "10-yr",
-   "yield_pct": 5.02,
-   "change_bp": 3,
-   "as_of": "2026-12-22",
-   "source": "US Treasury daily curve / Trading Economics 22-12-26 (from 4.99 in the previous update of 17-12-26)"
+   "yield_pct": 5.03,
+   "change_bp": 1,
+   "as_of": "2026-12-23",
+   "source": "AP / Yahoo Finance 23-12-26 (from 5.02 in the previous update of 22-12-26)"
   },
   {
    "country": "United Kingdom",
    "tenor": "10-yr",
-   "yield_pct": 5.03,
-   "change_bp": -1,
-   "as_of": "2026-12-22",
-   "source": "Trading Economics 22-12-26 (from 5.04 in the previous update of 17-12-26)"
+   "yield_pct": 5.05,
+   "change_bp": 2,
+   "as_of": "2026-12-23",
+   "source": "Trading Economics 23-12-26 (from 5.03 in the previous update of 22-12-26)"
   }
  ],
  "commentary": [
   {
    "order": 1,
-   "heading": "Chip curbs end Wall Street's winning run",
-   "body": "US shares slipped on Tuesday after four straight gains. The S&P 500 fell 0.42% to 7,318.1, the Nasdaq Composite 1.08% to 24,746.0 and the Dow 0.04%. Chipmakers led the falls after Congress passed a bill tightening limits on sales of advanced AI chips to China, which now awaits the President's signature. Nvidia lost 4.6%, with S&P Global also cutting its credit rating to AA-. Separately, US consumer confidence dropped to 92.2 in December from 102.4, well short of forecasts. Energy shares rose with oil.",
-   "as_of": "2026-12-23"
+   "heading": "Wall Street bounces back as Nvidia recovers",
+   "body": "US shares regained Tuesday's losses on Wednesday in light pre-Christmas trade. The S&P 500 rose 0.82% to 7,378.4, the Nasdaq Composite 1.14% to 25,029.0 and the Dow 0.65% to 50,106.5. Nvidia gained 4.4% after falling 4.6% a day earlier, as investors weighed how far a bill limiting sales of advanced chips to China will reach. The bill has passed Congress and awaits the President's signature. Rare earths companies also rose on reports that Beijing is considering export curbs in response.",
+   "as_of": "2026-12-24"
   },
   {
    "order": 2,
-   "heading": "ASX makes it four gains in a row",
-   "body": "The ASX 200 added 15.3 points, or 0.17%, to 8,890.6 on Tuesday, following a 1% rise on Monday. Nine of 11 sectors advanced in quiet pre-Christmas trade, led by communication services and consumer stocks. Telstra rose 1.0% and Woodside 1.2%. Technology and materials each fell about 0.5%, with Xero down 2.2% and Rio Tinto 1.0% lower as iron ore traded near US$85 a tonne.",
-   "as_of": "2026-12-23"
+   "heading": "ASX posts a fifth straight gain",
+   "body": "The ASX 200 added 77.9 points, or 0.88%, to 8,968.5 on Wednesday, shrugging off Tuesday's weaker Wall Street lead. Energy and consumer shares were the strongest. Woodside rose more than 2% after shipping the first LNG cargo from its Scarborough project, and Coles gained about 2% after reporting a lift in sales. Lynas and Iluka each climbed more than 5% on the rare earths news. Commonwealth Bank added 1.1%, while Pro Medicus fell more than 3%.",
+   "as_of": "2026-12-24"
   },
   {
    "order": 3,
-   "heading": "China weaker, London higher",
-   "body": "The chip bill also weighed on Chinese markets. The Shenzhen Component fell 1.95% to 10,621.4 and the Shanghai Composite 0.58% to 3,603.1, while Beijing warned of countermeasures. The Hang Seng edged up 0.07% to 22,230.7 as gains in banks and insurers offset falls in technology shares. In London, the FTSE 100 rose 0.45% to 10,802.3, helped by energy companies.",
-   "as_of": "2026-12-23"
+   "heading": "Hong Kong and London rise, mainland China slips",
+   "body": "The Hang Seng jumped 1.63% to 22,593.5, led by internet companies including Tencent, up 4.6%. Mainland markets fell again as the US chip bill weighed on technology hardware: the Shanghai Composite lost 0.68% to 3,578.6 and the Shenzhen Component 1.73% to 10,437.3. London's FTSE 100 rose 0.97% to 10,907.4, its fifth gain in a row, helped by banks and a higher takeover proposal for Imperial Brands.",
+   "as_of": "2026-12-24"
   },
   {
    "order": 4,
-   "heading": "RBA minutes keep both options open",
-   "body": "Minutes of the RBA's December meeting, when the cash rate was held at 4.85%, said rates could plausibly need to move either up or down in 2027. The Bank of Japan raised its policy rate to 1.50% from 1.25% on Friday, a 31-year high. China left its one-year benchmark lending rate at 3.00% on Monday, unchanged for a 19th straight month.",
-   "as_of": "2026-12-23"
+   "heading": "US inflation still well above target",
+   "body": "The US Federal Reserve's preferred inflation measure, the PCE index, rose 3.8% over the year to November, down from 3.9% in October. The core measure, which excludes food and energy, picked up to 3.4% from 3.3%, about a three-year high. The US economy grew at an annualised 4.3% in the September quarter, unchanged from the earlier estimate. Market pricing continues to lean towards another Fed rate rise in January.",
+   "as_of": "2026-12-24"
   },
   {
    "order": 5,
-   "heading": "Oil jumps, Australian dollar back at 65 US cents",
-   "body": "Brent crude rose more than 3% to about US$93.80 a barrel after further attacks on tankers and reported strikes on Saudi energy sites. The US 10-year bond yield was steady at 5.02%, with Australia's at 4.80% and the UK's at 5.03%. The Australian dollar was near 65.0 US cents this morning, up from about 64.5 US cents on Friday.",
-   "as_of": "2026-12-23"
+   "heading": "Oil gives back its gains",
+   "body": "Brent crude fell about 3.5% to US$90.65 a barrel after President Trump said he had no immediate plans for military action against Iran and US crude stockpiles rose unexpectedly. The US 10-year bond yield edged up to 5.03%, with Australia's at 4.83% and the UK's at 5.05%. The Australian dollar was little changed this morning at about 65.0 US cents.",
+   "as_of": "2026-12-24"
   },
   {
    "order": 6,
    "heading": "What to watch",
-   "body": "ASX futures pointed to a slightly higher open this morning. US inflation (PCE) for November and an updated reading of September-quarter economic growth are due tonight, Sydney time. The ASX closes early on Thursday and is shut on Friday and Monday; US markets also close early on Thursday and are shut on Friday. Minutes of the US Federal Reserve's December meeting are due on 30 December, and Australia's November inflation figures on 6 January.",
-   "as_of": "2026-12-23"
+   "body": "ASX futures pointed to a rise of about 0.6% at the open this morning. The ASX closes early today, at 2:10pm Sydney time, and is shut on Friday and Monday. US markets also close early on Thursday and are shut on Friday. Minutes of the Fed's December meeting are due on 30 December, and Australia's November inflation figures on 6 January.",
+   "as_of": "2026-12-24"
   }
  ]
 }
