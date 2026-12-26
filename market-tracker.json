@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T09:23:15+11:00",
+ "updated": "2026-12-27T09:23:20+11:00",
  "indices": [
   {
    "index": "S&P/ASX 200",
@@ -224,39 +224,39 @@
  "commentary": [
   {
    "order": 1,
-   "heading": "China slips while most markets rest",
-   "body": "With Wall Street, London, Hong Kong and Australia closed for Christmas, mainland China and Japan were the main markets trading on Friday, and both fell. The Shanghai Composite lost 0.73% to 3,557.7 and the Shenzhen Component dropped 1.60% to 10,310.1. Chip and other technology shares were among the hardest hit, while large banks, insurers and rare earth companies rose. The CSI 300 index of large Chinese companies fell 2.2% over the week, its weakest in two months.",
-   "as_of": "2026-12-26"
+   "heading": "A strong Christmas week for shares",
+   "body": "Markets are closed for the weekend, so the figures on this page are the last closes before or on Christmas Day. In a week shortened by the holiday, the S&P 500 rose about 1.8% to 7,430.9 and the Nasdaq Composite about 1.2% to 25,187.2. Thursday's half-day session added 0.71% and 0.63% respectively. Even so, the S&P 500 remains more than 5% below its 6 October record, after worries about spending on artificial intelligence weighed on shares earlier in the quarter.",
+   "as_of": "2026-12-27"
   },
   {
    "order": 2,
-   "heading": "Chip curbs test the trade truce",
-   "body": "The selling followed President Trump's statement on Thursday that he will sign a bill tightening China's access to advanced US chips and chipmaking equipment. Beijing has promised countermeasures and is reported to be considering new limits on rare earth exports. The six-month extension of the US-China trade truce, to 10 July 2027, does not cover export controls. At the time of writing, there was no confirmation the bill had been signed.",
-   "as_of": "2026-12-26"
+   "heading": "ASX back above 9,000",
+   "body": "The ASX 200 gained about 2.7% for the week to 9,026.9, its first finish above 9,000 since 10 December. Thursday's 0.65% rise was the sixth in a row. Banks and resources companies did most of the lifting over the week, and Fortescue jumped 6.5% on Thursday after concluding iron ore sales talks with China's state-backed buyer. The local market is closed again on Monday for the Boxing Day holiday.",
+   "as_of": "2026-12-27"
   },
   {
    "order": 3,
-   "heading": "Wall Street and the ASX ended the week higher",
-   "body": "Both markets last traded on Thursday, in shortened sessions. The S&P 500 rose 0.71% to 7,430.9 and the Nasdaq Composite 0.63% to 25,187.2, with all 11 S&P 500 sectors higher. The ASX 200 gained 0.65% to 9,026.9, its sixth rise in a row, led by miners. Fortescue jumped 6.5% after concluding iron ore sales talks with China's state-backed buyer. The MSCI World index of developed markets added 0.69% to 4,753.5.",
-   "as_of": "2026-12-26"
+   "heading": "China goes the other way",
+   "body": "Mainland Chinese shares fell on Friday and over the week. The Shanghai Composite lost 0.73% on the day to 3,557.7, down about 1.7% for the week, while the Shenzhen Component fell 1.60% to 10,310.1, a weekly loss of almost 4%. President Trump has said he will sign a bill tightening China's access to advanced US chips and chipmaking equipment. Beijing has promised countermeasures if it becomes law. We found no confirmation this morning that it had been signed.",
+   "as_of": "2026-12-27"
   },
   {
    "order": 4,
-   "heading": "Japanese inflation picks up",
-   "body": "Core consumer prices in Tokyo, an early guide to Japan's national figures, rose 3.1% in the year to December, slightly less than economists expected. The Bank of Japan lifted its policy rate to 1.50% a week earlier. The Nikkei 225 fell 0.61% to 60,245.0. In the US, market pricing still leans strongly towards a Federal Reserve rate rise in January. Australia's cash rate remains 4.85%.",
-   "as_of": "2026-12-26"
+   "heading": "Inflation keeps the Fed in focus",
+   "body": "The Federal Reserve's preferred inflation gauge, which excludes food and energy, rose 3.4% in the year to November, well above its 2% goal. Market pricing late in the week put the chance of another US rate rise in January at about 85%. In Australia, minutes of the Reserve Bank's December meeting showed it is prepared to move in either direction. The cash rate is 4.85%.",
+   "as_of": "2026-12-27"
   },
   {
    "order": 5,
    "heading": "Oil, bonds and the Australian dollar",
-   "body": "Oil and most bond markets were closed on Friday. Brent crude last settled at US$90.80 a barrel, up about 0.9% for the week, as easing concern about new US military action against Iran was offset by continuing attacks on ships near the Strait of Hormuz. Ten-year bond yields were last at 5.03% in the US, 4.81% in Australia and 5.04% in the UK. The Australian dollar was slightly lower at about 65.1 US cents in thin trading.",
-   "as_of": "2026-12-26"
+   "body": "Iran said on Saturday that five more oil tankers had caught fire after hitting mines in or near the Strait of Hormuz. The US and shipping groups dispute that mines are the cause. Oil has not traded since; Brent crude last settled at US$90.80 a barrel. Ten-year bond yields were last at 5.03% in the US, 4.81% in Australia and 5.04% in the UK. The Australian dollar ended the week at about 65.1 US cents.",
+   "as_of": "2026-12-27"
   },
   {
    "order": 6,
    "heading": "What to watch",
-   "body": "US trading resumes on Monday, while the ASX and London reopen on Tuesday 29 December. Minutes of the Fed's December meeting are due on 30 December and China's official factory survey on 31 December, when the ASX also closes early at 2:10pm. Australia's November inflation figures follow on 6 January, and the Reserve Bank's next decision is on 9 February.",
-   "as_of": "2026-12-26"
+   "body": "China is due to publish November industrial profits later today. US and mainland Chinese markets trade on Monday, while the ASX and London reopen on Tuesday 29 December. Minutes of the Fed's December meeting are due on 30 December and China's official factory survey on 31 December, when the ASX closes early at 2:10pm. Australia's November inflation figures follow on 6 January, and the Reserve Bank's next decision is on 9 February.",
+   "as_of": "2026-12-27"
   }
  ]
 }
