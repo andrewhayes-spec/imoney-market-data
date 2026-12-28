@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T09:23:22+11:00",
+ "updated": "2026-12-29T09:23:16+11:00",
  "indices": [
   {
    "index": "S&P/ASX 200",
@@ -13,20 +13,20 @@
   {
    "index": "S&P 500",
    "market": "United States",
-   "level": 7430.93,
-   "change_pct": 0.71,
-   "as_of": "2026-12-24",
+   "level": 7418.97,
+   "change_pct": -0.16,
+   "as_of": "2026-12-28",
    "status": "Close",
-   "source": "AP 24-12-26 early close (up 52.49 pts from 7378.44)"
+   "source": "Yahoo Finance / Seoul Economic Daily 28-12-26 close (down 11.96 pts from 7430.93)"
   },
   {
    "index": "Nasdaq Composite",
    "market": "United States",
-   "level": 25187.15,
-   "change_pct": 0.63,
-   "as_of": "2026-12-24",
+   "level": 25090.63,
+   "change_pct": -0.38,
+   "as_of": "2026-12-28",
    "status": "Close",
-   "source": "AP 24-12-26 early close (up 158.19 pts from 25028.96)"
+   "source": "Yahoo Finance / Seoul Economic Daily 28-12-26 close (down 96.52 pts from 25187.15)"
   },
   {
    "index": "MSCI World (USD)",
@@ -49,37 +49,32 @@
   {
    "index": "Shanghai Composite",
    "market": "China",
-   "level": 3557.74,
-   "change_pct": -0.73,
-   "as_of": "2026-12-25",
+   "level": 3553.67,
+   "change_pct": -0.11,
+   "as_of": "2026-12-28",
    "status": "Close",
-   "source": "ad-hoc-news / Zhitong Finance 25-12-26 close (down 25.98 pts from 3583.72)"
+   "source": "ad-hoc-news / Trading Economics 28-12-26 close (down 4.07 pts from 3557.74)"
   },
   {
    "index": "Shenzhen Component",
    "market": "China",
-   "level": 10310.05,
-   "change_pct": -1.6,
-   "as_of": "2026-12-25",
+   "level": 10274.88,
+   "change_pct": -0.34,
+   "as_of": "2026-12-28",
    "status": "Close",
-   "source": "ad-hoc-news / Zhitong Finance 25-12-26 close (down 168.01 pts from 10478.06)"
+   "source": "ad-hoc-news / Trading Economics 28-12-26 close (down 35.17 pts from 10310.05)"
   },
   {
    "index": "Hang Seng",
    "market": "Hong Kong",
-   "level": 22697.41,
-   "change_pct": 0.46,
-   "as_of": "2026-12-24",
+   "level": 22383.55,
+   "change_pct": -1.38,
+   "as_of": "2026-12-28",
    "status": "Close",
-   "source": "AP / The Standard 24-12-26 half-day close (up 103.92 pts from 22593.49)"
+   "source": "ad-hoc-news / Trading Economics 28-12-26 close (down 313.86 pts from 22697.41)"
   }
  ],
  "audusd": [
-  {
-   "date": "2026-12-21",
-   "rate": 0.646,
-   "source": "ABC News (approx 6:55am AEDT Mon 21-12-26; +0.2%; no trading over the weekend)"
-  },
   {
    "date": "2026-12-22",
    "rate": 0.649,
@@ -109,6 +104,11 @@
    "date": "2026-12-28",
    "rate": 0.6521,
    "source": "XE mid-market (approx 6:15am AEDT Mon 28-12-26; Friday close 0.6510 Trading Economics or 0.6519 Barchart; thin holiday trading)"
+  },
+  {
+   "date": "2026-12-29",
+   "rate": 0.6511,
+   "source": "Trading Economics (read morning of Tue 29-12-26 AEDT; page dated 28-12-26; +0.02%; XE mid-market 0.6512)"
   }
  ],
  "cash_rates": [
@@ -199,18 +199,18 @@
   {
    "country": "Australia",
    "tenor": "10-yr",
-   "yield_pct": 4.81,
-   "change_bp": -2,
-   "as_of": "2026-12-24",
-   "source": "Trading Economics / ABC News 24-12-26 (from 4.83 in the previous update of 23-12-26)"
+   "yield_pct": 4.83,
+   "change_bp": 2,
+   "as_of": "2026-12-28",
+   "source": "Trading Economics 28-12-26 (from 4.81 in the previous update of 24-12-26)"
   },
   {
    "country": "United States",
    "tenor": "10-yr",
    "yield_pct": 5.03,
    "change_bp": 0,
-   "as_of": "2026-12-24",
-   "source": "Trading Economics / Motley Fool 24-12-26 (unchanged from 5.03 in the previous update of 23-12-26)"
+   "as_of": "2026-12-28",
+   "source": "TheStreet / Trading Economics 28-12-26 (unchanged from 5.03 in the previous update of 24-12-26)"
   },
   {
    "country": "United Kingdom",
@@ -224,39 +224,39 @@
  "commentary": [
   {
    "order": 1,
-   "heading": "Holiday closes, but weekend news to absorb",
-   "body": "Share markets have not traded since Christmas, so the index figures on this page are the last closes from 24 or 25 December. Wall Street went into the break on a firm note. The S&P 500 finished Thursday's shortened session up 0.71% at 7,430.9, and the Nasdaq Composite rose 0.63% to 25,187.2, helped by gains in very large companies such as Meta and Alphabet. New York reopens tonight, Sydney time.",
-   "as_of": "2026-12-28"
+   "heading": "Wall Street slips after US strike on Cuba",
+   "body": "US shares eased on Monday in the first session after Christmas. The S&P 500 fell 0.16% to 7,419.0 and the Nasdaq Composite lost 0.38% to 25,090.6. The US military struck a military facility and naval shipyard in Havana, which President Trump said was aimed at Cuba's missile and drone program. Cruise and airline shares fell. Several very large companies also weakened, with Alphabet and Meta down about 1% and Tesla about 2%. Energy was the strongest sector, up 0.5%.",
+   "as_of": "2026-12-29"
   },
   {
    "order": 2,
-   "heading": "Trump changes course on the chip bill",
-   "body": "On Sunday President Trump said he would not sign a bill tightening limits on sales of advanced chips to China, three days after saying he would. He does not plan to veto it, so it is still expected to become law around the new year. China has threatened to respond. The two countries last week extended their wider trade truce by six months, to 10 July 2027.",
-   "as_of": "2026-12-28"
+   "heading": "Chip shares recover from early falls",
+   "body": "Chipmakers opened lower as investors weighed a US bill tightening limits on sales of advanced chips to China. Mr Trump has said he will let it become law without his signature, which is expected around the new year. The Philadelphia Semiconductor Index recovered to finish up 0.8%, although Micron still fell 1.8%. US rare earth producers rose on reports that China may tighten its own export controls in response.",
+   "as_of": "2026-12-29"
   },
   {
    "order": 3,
-   "heading": "ASX closed until Tuesday",
-   "body": "The local market is shut today for the Boxing Day holiday. The ASX 200 last closed at 9,026.9, up 0.65% on Thursday for a sixth straight gain and its first finish above 9,000 since 10 December. Materials led that session, with Fortescue up 6.5%, while technology and energy shares slipped.",
-   "as_of": "2026-12-28"
+   "heading": "ASX reopens after a four-day break",
+   "body": "The local market trades today for the first time since Christmas Eve. The ASX 200 last closed at 9,026.9, up 0.65% that day for a sixth straight gain. Today is its first chance to respond to the Cuba strike, the chip bill and Monday's moves overseas.",
+   "as_of": "2026-12-29"
   },
   {
    "order": 4,
-   "heading": "China's profit growth slows",
-   "body": "Profits at China's large industrial companies rose 4.9% in the year to November, down from 20.1% in October and the slowest pace since August. Electronics makers' profits roughly doubled over the first 11 months, while carmakers' fell 28.5%. The Shanghai Composite closed 0.73% lower on Friday at 3,557.7 and the Shenzhen Component lost 1.60% to 10,310.1.",
-   "as_of": "2026-12-28"
+   "heading": "Hong Kong leads Asia lower",
+   "body": "The chip bill weighed more heavily in Asia. The Hang Seng dropped 1.38% to 22,383.6, giving back part of last week's gains, with technology companies such as Tencent and Xiaomi among the falls. The Shanghai Composite slipped 0.11% to 3,553.7 and the Shenzhen Component lost 0.34% to 10,274.9. Chipmaker SMIC fell about 5%.",
+   "as_of": "2026-12-29"
   },
   {
    "order": 5,
-   "heading": "Rates, oil and the Australian dollar",
-   "body": "Iran reported more oil tankers on fire in and around the Strait of Hormuz over the weekend and blamed mines. The US rejects that explanation. Brent crude last settled at US$90.80 a barrel on Thursday. Ten-year bond yields were last at 5.03% in the US, 4.81% in Australia and 5.04% in the UK. The Australian dollar was near 65.2 US cents early this morning in thin trading.",
-   "as_of": "2026-12-28"
+   "heading": "Oil, bonds and the Australian dollar",
+   "body": "Brent crude jumped briefly after the Cuba strike, then eased to about US$90 a barrel, from US$90.80 on Thursday. A firmer US dollar and steady Gulf exports outweighed concern about tanker fires near the Strait of Hormuz. The US 10-year bond yield was little changed at 5.03%, while Australia's was 4.83%. The Australian dollar was near 65.1 US cents this morning, slightly below yesterday's reading of 65.2.",
+   "as_of": "2026-12-29"
   },
   {
    "order": 6,
    "heading": "What to watch",
-   "body": "Oil's first full session since the tanker reports is today. The ASX and London reopen on Tuesday 29 December. Minutes of the US Federal Reserve's December meeting, when it raised rates to 4.00–4.25%, arrive early on Thursday 31 December, Sydney time. China's factory surveys follow that day, and the ASX closes early at 2:10pm. Australia's November inflation figures are due on 6 January, and the Reserve Bank next decides on 9 February.",
-   "as_of": "2026-12-28"
+   "body": "London also reopens today. Minutes of the US Federal Reserve's December meeting, when it raised rates to 4.00–4.25%, are due at 6am Thursday 31 December, Sydney time. China's factory surveys are due that day, and the ASX closes early at 2:10pm. Australian and US markets are shut on Friday for New Year's Day. Australia's November inflation figures are due on 6 January; the October reading was 4.9%. The Reserve Bank next decides on 9 February, with the cash rate at 4.85%.",
+   "as_of": "2026-12-29"
   }
  ]
 }
