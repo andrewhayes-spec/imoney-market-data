@@ -1,85 +1,80 @@
 {
- "updated": "2026-12-31T09:23:12+11:00",
+ "updated": "2027-01-01T09:23:28+11:00",
  "indices": [
   {
    "index": "S&P/ASX 200",
    "market": "Australia",
-   "level": 9075.8,
-   "change_pct": -0.02,
-   "as_of": "2026-12-30",
+   "level": 8994.5,
+   "change_pct": -0.9,
+   "as_of": "2026-12-31",
    "status": "Close",
-   "source": "MT Newswires via Yahoo Finance / Investing.com 30-12-26 close (down 2.20 pts from 9078.0)"
+   "source": "ad-hoc-news / Beloud 31-12-26 early close 2:10pm AEDT (down 81.30 pts from 9075.80)"
   },
   {
    "index": "S&P 500",
    "market": "United States",
-   "level": 7331.44,
-   "change_pct": -0.84,
-   "as_of": "2026-12-30",
+   "level": 7265.61,
+   "change_pct": -0.9,
+   "as_of": "2026-12-31",
    "status": "Close",
-   "source": "AP 30-12-26 close (down 61.96 pts from 7393.40)"
+   "source": "Motley Fool / Kiplinger 31-12-26 close (down 65.83 pts from 7331.44)"
   },
   {
    "index": "Nasdaq Composite",
    "market": "United States",
-   "level": 24729.82,
-   "change_pct": -0.83,
-   "as_of": "2026-12-30",
+   "level": 24493.17,
+   "change_pct": -0.96,
+   "as_of": "2026-12-31",
    "status": "Close",
-   "source": "AP 30-12-26 close (down 206.51 pts from 24936.33)"
+   "source": "Motley Fool / Kiplinger 31-12-26 close (down 236.65 pts from 24729.82)"
   },
   {
    "index": "MSCI World (USD)",
    "market": "Global developed",
-   "level": 4746.45,
-   "change_pct": -0.15,
-   "as_of": "2026-12-28",
+   "level": 4668.29,
+   "change_pct": -0.85,
+   "as_of": "2026-12-31",
    "status": "Close",
-   "source": "MarketScreener end-of-day 28-12-26 (down 7.07 pts from 4753.52)"
+   "source": "Investing.com end-of-day 31-12-26 (down 40.24 pts from 4708.53)"
   },
   {
    "index": "FTSE 100",
    "market": "United Kingdom",
-   "level": 10948.63,
-   "change_pct": 0.03,
-   "as_of": "2026-12-30",
+   "level": 10954.15,
+   "change_pct": 0.05,
+   "as_of": "2026-12-31",
    "status": "Close",
-   "source": "Share Talk / AOL 30-12-26 close (up 3.16 pts from 10945.47)"
+   "source": "AOL / Share Talk 31-12-26 shortened session close (up 5.52 pts from 10948.63)"
   },
   {
    "index": "Shanghai Composite",
    "market": "China",
-   "level": 3583.57,
-   "change_pct": 0.59,
-   "as_of": "2026-12-30",
+   "level": 3610.97,
+   "change_pct": 0.76,
+   "as_of": "2026-12-31",
    "status": "Close",
-   "source": "Longbridge / Trading Economics 30-12-26 close (up 21.07 pts from 3562.50)"
+   "source": "ad-hoc-news / Trading Economics 31-12-26 close (up 27.40 pts from 3583.57)"
   },
   {
    "index": "Shenzhen Component",
    "market": "China",
-   "level": 10324.0,
-   "change_pct": 0.06,
-   "as_of": "2026-12-30",
+   "level": 10497.77,
+   "change_pct": 1.68,
+   "as_of": "2026-12-31",
    "status": "Close",
-   "source": "Longbridge / Trading Economics 30-12-26 close (rounded to the nearest point; from 10317.81)"
+   "source": "ad-hoc-news / Trading Economics 31-12-26 close (previous close approx 10324)"
   },
   {
    "index": "Hang Seng",
    "market": "Hong Kong",
-   "level": 22723.81,
-   "change_pct": 1.01,
-   "as_of": "2026-12-30",
+   "level": 22773.48,
+   "change_pct": 0.22,
+   "as_of": "2026-12-31",
    "status": "Close",
-   "source": "ad-hoc-news / Trading Economics 30-12-26 close (up 227.72 pts from 22496.09)"
+   "source": "Trading Economics / RTHK 31-12-26 half-day close (up 49.67 pts from 22723.81)"
   }
  ],
  "audusd": [
-  {
-   "date": "2026-12-24",
-   "rate": 0.6501,
-   "source": "ABC News (approx 7:20am AEDT Thu 24-12-26; +0.02%; Trading Economics 0.6505)"
-  },
   {
    "date": "2026-12-25",
    "rate": 0.6515,
@@ -109,6 +104,11 @@
    "date": "2026-12-31",
    "rate": 0.647,
    "source": "Trading Economics (read morning of Thu 31-12-26 AEDT; page dated 30-12-26; -0.36%; FXStreet also near 0.6470)"
+  },
+  {
+   "date": "2027-01-01",
+   "rate": 0.6475,
+   "source": "Trading Economics (read morning of Fri 01-01-27 AEDT; page dated 31-12-26; +0.05%)"
   }
  ],
  "cash_rates": [
@@ -199,64 +199,64 @@
   {
    "country": "Australia",
    "tenor": "10-yr",
-   "yield_pct": 4.86,
-   "change_bp": -1,
-   "as_of": "2026-12-30",
-   "source": "Trading Economics 30-12-26 (from 4.87 in the previous update of 29-12-26)"
+   "yield_pct": 4.87,
+   "change_bp": 0,
+   "as_of": "2026-12-31",
+   "source": "Trading Economics 31-12-26 (4.866; +0.1 bp on the day; previous update here showed 4.86)"
   },
   {
    "country": "United States",
    "tenor": "10-yr",
-   "yield_pct": 5.07,
-   "change_bp": 0,
-   "as_of": "2026-12-30",
-   "source": "AP 30-12-26 (held at 5.07 on the day per AP; previous update here showed 5.06)"
+   "yield_pct": 5.21,
+   "change_bp": 15,
+   "as_of": "2026-12-31",
+   "source": "AP 31-12-26 (up from 5.06 late Wednesday per AP; previous update here showed 5.07)"
   },
   {
    "country": "United Kingdom",
    "tenor": "10-yr",
-   "yield_pct": 5.07,
-   "change_bp": 0,
-   "as_of": "2026-12-30",
-   "source": "Trading Economics 30-12-26 (unchanged from the previous update of 29-12-26)"
+   "yield_pct": 5.14,
+   "change_bp": 7,
+   "as_of": "2026-12-31",
+   "source": "Trading Economics 31-12-26 (from 5.07 in the previous update of 30-12-26)"
   }
  ],
  "commentary": [
   {
    "order": 1,
-   "heading": "Wall Street falls for a third day",
-   "body": "US shares dropped on Wednesday in light holiday trading, with about 86% of S&P 500 companies losing ground. The S&P 500 fell 0.84% to 7,331.4 and the Nasdaq Composite lost 0.83% to 24,729.8. Large technology companies weighed most, with Nvidia down 2.5% and Meta down 2.3%. Cybersecurity shares went the other way after Google said code for its Gemini AI models had been stolen. Okta rose 4.8% and CrowdStrike 3.4%.",
-   "as_of": "2026-12-31"
+   "heading": "Wall Street ends 2026 with a fourth fall",
+   "body": "US shares fell on Thursday, the last trading day of the year, as oil and bond yields jumped. The S&P 500 lost 0.90% to 7,265.6 and the Nasdaq Composite 0.96% to 24,493.2. About 95% of S&P 500 companies declined. Airlines were hit by the prospect of dearer fuel, and Nvidia fell 1.8%. Copper producer Freeport-McMoRan rose more than 12%. The S&P 500 still gained 6.1% over 2026, its smallest annual rise since 2022.",
+   "as_of": "2027-01-01"
   },
   {
    "order": 2,
-   "heading": "Fed minutes point to more rate rises",
-   "body": "Minutes of the US Federal Reserve's December meeting showed almost all officials expected further gradual rate rises. Most felt progress on inflation had stalled, and a couple had wanted a half-point increase rather than the quarter-point move to 4.00–4.25%. Futures pricing puts the chance of another rise in January at about 85%.",
-   "as_of": "2026-12-31"
+   "heading": "Oil and copper drive the day",
+   "body": "Brent crude rose 6.9% to US$90.17 a barrel after a report that US officials had discussed new military strikes on Iran. Attacks on shipping in the Strait of Hormuz added to supply concerns. Copper also surged after the US announced a 15% tariff on refined copper imports, effective 1 January.",
+   "as_of": "2027-01-01"
   },
   {
    "order": 3,
-   "heading": "ASX run ends, just",
-   "body": "The ASX 200 slipped 0.02% to 9,075.8 on Wednesday, a fall of about two points that ended a seven-day winning run. Real estate was the weakest sector amid concern about US interest rates, and technology shares fell after the Google breach. Miners eased as iron ore softened, with Fortescue down 1.8%. Energy and consumer staples rose, with Woodside up 1.4% and Woolworths also higher.",
-   "as_of": "2026-12-31"
+   "heading": "ASX closes the year lower",
+   "body": "The ASX 200 fell 0.90% to 8,994.5 in Thursday's shortened session, with nine of 11 sectors down. Property trusts lost 2.2% and financials 1.5% after US Federal Reserve minutes pointed to more rate rises. Commonwealth Bank fell 1.55%. Materials rose 0.6% as copper miners rallied, with Sandfire up 4.1% and BHP up 1.0%. The index gained 3.2% over 2026, its weakest year since 2022.",
+   "as_of": "2027-01-01"
   },
   {
    "order": 4,
-   "heading": "China and Hong Kong gain",
-   "body": "The Hang Seng rose 1.01% to 22,723.8, helped by technology and car makers. BYD gained about 6.4% after China announced new-energy vehicle trade-in subsidies for 2027. The Shanghai Composite added 0.59% to 3,583.6, supported by plans for more share buybacks at state-owned companies, while the Shenzhen Component edged up 0.06% to 10,324. In London, the FTSE 100 rose 0.03% to 10,948.6, its eighth gain in a row.",
-   "as_of": "2026-12-31"
+   "heading": "China and Hong Kong rise",
+   "body": "The Shanghai Composite added 0.76% to 3,611.0 and the Shenzhen Component 1.68% to 10,497.8, helped by cybersecurity shares and pledges of share purchases by state investment firms. China's official factory survey edged up to 49.5 in December from 49.4, still below the 50 mark that separates growth from contraction. The Hang Seng rose 0.22% to 22,773.5, but lost about 11% over the year. London's FTSE 100 gained 0.05% to 10,954.2, its ninth rise in a row.",
+   "as_of": "2027-01-01"
   },
   {
    "order": 5,
-   "heading": "Bonds, oil and the Australian dollar",
-   "body": "Bond yields were little changed. The 10-year yield was 5.07% in both the US and the UK, and 4.86% in Australia. Brent crude fell 2.6% to US$87.03 a barrel after US crude stockpiles rose. The Australian dollar slipped to about 64.7 US cents this morning, from 65.0 yesterday, as the US dollar strengthened.",
-   "as_of": "2026-12-31"
+   "heading": "Bond yields and the Australian dollar",
+   "body": "The US 10-year yield climbed to 5.21% from 5.06%, as dearer oil added to inflation worries. The UK 10-year yield rose to 5.14%, while Australia's was steady at 4.87%. US weekly jobless claims rose by 6,000 to 188,000, still very low. The Australian dollar was little changed at about 64.8 US cents.",
+   "as_of": "2027-01-01"
   },
   {
    "order": 6,
    "heading": "What to watch",
-   "body": "China's official factory survey is due at 12:30pm today, Sydney time. November's reading was 49.4, and a figure below 50 signals contraction. The ASX closes early today at 2:10pm. US weekly jobless claims are due early on Friday, Sydney time. Australian and US markets are closed on Friday for New Year's Day. Australia's November inflation figures follow on 6 January, after October's 4.9%. The Fed next decides on 27 January and the Reserve Bank, with its cash rate at 4.85%, on 9 February.",
-   "as_of": "2026-12-31"
+   "body": "Australian and US markets are closed today for New Year's Day and reopen on Monday. A US manufacturing survey is due early on Wednesday, Sydney time. Australia's November inflation figures are due on Wednesday 6 January, after October's 4.9%. The US December jobs report follows early on Saturday 9 January, Sydney time. The Fed next decides on 27 January and the Reserve Bank, with its cash rate at 4.85%, on 9 February.",
+   "as_of": "2027-01-01"
   }
  ]
 }
