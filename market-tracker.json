@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T09:23:28+11:00",
+ "updated": "2027-01-02T09:23:14+11:00",
  "indices": [
   {
    "index": "S&P/ASX 200",
@@ -76,11 +76,6 @@
  ],
  "audusd": [
   {
-   "date": "2026-12-25",
-   "rate": 0.6515,
-   "source": "Trading Economics (read morning of Fri 25-12-26 AEDT; page dated 24-12-26; +0.13%; thin holiday trading)"
-  },
-  {
    "date": "2026-12-26",
    "rate": 0.651,
    "source": "Trading Economics (approx 6:50am AEDT Sat 26-12-26; page dated 25-12-26; -0.11%; thin holiday trading)"
@@ -109,6 +104,11 @@
    "date": "2027-01-01",
    "rate": 0.6475,
    "source": "Trading Economics (read morning of Fri 01-01-27 AEDT; page dated 31-12-26; +0.05%)"
+  },
+  {
+   "date": "2027-01-02",
+   "rate": 0.6476,
+   "source": "Trading Economics (approx 6:50am AEDT Sat 02-01-27; page dated 01-01-27; +0.01%; exchange-rates.org 0.6477; thin holiday trading)"
   }
  ],
  "cash_rates": [
@@ -224,39 +224,39 @@
  "commentary": [
   {
    "order": 1,
-   "heading": "Wall Street ends 2026 with a fourth fall",
-   "body": "US shares fell on Thursday, the last trading day of the year, as oil and bond yields jumped. The S&P 500 lost 0.90% to 7,265.6 and the Nasdaq Composite 0.96% to 24,493.2. About 95% of S&P 500 companies declined. Airlines were hit by the prospect of dearer fuel, and Nvidia fell 1.8%. Copper producer Freeport-McMoRan rose more than 12%. The S&P 500 still gained 6.1% over 2026, its smallest annual rise since 2022.",
-   "as_of": "2027-01-01"
+   "heading": "Markets pause for New Year's Day",
+   "body": "Share markets in Australia, the US, the UK, China and Hong Kong were closed on Friday, so the index levels on this page are Thursday's final closes for 2026. Trading resumes on Monday 4 January.",
+   "as_of": "2027-01-02"
   },
   {
    "order": 2,
-   "heading": "Oil and copper drive the day",
-   "body": "Brent crude rose 6.9% to US$90.17 a barrel after a report that US officials had discussed new military strikes on Iran. Attacks on shipping in the Strait of Hormuz added to supply concerns. Copper also surged after the US announced a 15% tariff on refined copper imports, effective 1 January.",
-   "as_of": "2027-01-01"
+   "heading": "Wall Street's soft finish",
+   "body": "US shares fell on Thursday as oil and bond yields jumped. The S&P 500 lost 0.90% to 7,265.6 and the Nasdaq Composite 0.96% to 24,493.2. Technology shares were the biggest drag and airlines fell on the prospect of dearer fuel, while copper producer Freeport-McMoRan gained 12.5%. December was the S&P 500's fourth monthly fall in a row, its longest losing run since 2011. Even so, it rose 6.1% over 2026 and the Nasdaq 5.4%.",
+   "as_of": "2027-01-02"
   },
   {
    "order": 3,
-   "heading": "ASX closes the year lower",
-   "body": "The ASX 200 fell 0.90% to 8,994.5 in Thursday's shortened session, with nine of 11 sectors down. Property trusts lost 2.2% and financials 1.5% after US Federal Reserve minutes pointed to more rate rises. Commonwealth Bank fell 1.55%. Materials rose 0.6% as copper miners rallied, with Sandfire up 4.1% and BHP up 1.0%. The index gained 3.2% over 2026, its weakest year since 2022.",
-   "as_of": "2027-01-01"
+   "heading": "Iran tensions keep oil in focus",
+   "body": "Brent crude rose 7.1% on Thursday to US$90.33 a barrel after reports that the US was considering new strikes on Iran. On Friday, Iran's foreign minister said the country was ready for war, while President Trump said nothing was imminent. Iran also said tankers had hit mines in the Strait of Hormuz, a claim that has not been independently verified. Copper jumped about 10% after the US announced a 15% tariff on refined copper imports from 1 January.",
+   "as_of": "2027-01-02"
   },
   {
    "order": 4,
-   "heading": "China and Hong Kong rise",
-   "body": "The Shanghai Composite added 0.76% to 3,611.0 and the Shenzhen Component 1.68% to 10,497.8, helped by cybersecurity shares and pledges of share purchases by state investment firms. China's official factory survey edged up to 49.5 in December from 49.4, still below the 50 mark that separates growth from contraction. The Hang Seng rose 0.22% to 22,773.5, but lost about 11% over the year. London's FTSE 100 gained 0.05% to 10,954.2, its ninth rise in a row.",
-   "as_of": "2027-01-01"
+   "heading": "How the ASX ended 2026",
+   "body": "The ASX 200 fell 0.90% to 8,994.5 in Thursday's shortened session, with nine of 11 sectors lower. The four major banks each lost about 1.5%. Miners held up better, with BHP up 1.0% and Rio Tinto up 0.7%. The index gained 3.2% over the year, its weakest result since 2022.",
+   "as_of": "2027-01-02"
   },
   {
    "order": 5,
-   "heading": "Bond yields and the Australian dollar",
-   "body": "The US 10-year yield climbed to 5.21% from 5.06%, as dearer oil added to inflation worries. The UK 10-year yield rose to 5.14%, while Australia's was steady at 4.87%. US weekly jobless claims rose by 6,000 to 188,000, still very low. The Australian dollar was little changed at about 64.8 US cents.",
-   "as_of": "2027-01-01"
+   "heading": "A mixed year overseas",
+   "body": "London's FTSE 100 was among the stronger markets, rising 10.3% over 2026 to 10,954.2, helped by energy companies and banks. The Hang Seng fell about 11% to 22,773.5 and the Shanghai Composite about 9% to 3,611.0, although both rose on the final day.",
+   "as_of": "2027-01-02"
   },
   {
    "order": 6,
-   "heading": "What to watch",
-   "body": "Australian and US markets are closed today for New Year's Day and reopen on Monday. A US manufacturing survey is due early on Wednesday, Sydney time. Australia's November inflation figures are due on Wednesday 6 January, after October's 4.9%. The US December jobs report follows early on Saturday 9 January, Sydney time. The Fed next decides on 27 January and the Reserve Bank, with its cash rate at 4.85%, on 9 February.",
-   "as_of": "2027-01-01"
+   "heading": "Rates, currency and what to watch",
+   "body": "The US 10-year yield ended the year at 5.21%, the UK's at 5.14% and Australia's at 4.87%. The Australian dollar was steady in thin holiday trading at about 64.8 US cents. Australia's November inflation figures are due on Wednesday 6 January, after October's 4.9%. A US manufacturing survey is due early that day, Sydney time, and the US December jobs report early on Saturday 9 January, with China's inflation data later that day. The US Federal Reserve next meets on 26–27 January and the Reserve Bank, with its cash rate at 4.85%, decides on 9 February.",
+   "as_of": "2027-01-02"
   }
  ]
 }
